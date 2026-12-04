@@ -43,3 +43,7 @@ slides/_present_build.html
 
 # Bảng tổng hợp kiểu Sheet lớp (có tên người đề xuất) -> nộp Drive, không đưa lên repo
 bang_lop_*.xlsx
+
+# Thư mục gom file để tải lên Drive
+nop_bai/
+*.zip
