@@ -47,6 +47,7 @@ Tên nhóm trong tên file mặc định là `DaiTuongTL` (đổi bằng biến 
 | 6 | Lấy mẫu ≥ 60 nhãn cho Phiếu QC 2 | `python code/qc_sample.py --n 60` → `qc2_sheet.csv` |
 | 6 | Áp quy tắc Release / Hold / Rework | `python code/decide.py` → `decision.md` |
 | 5 | Ảnh bằng chứng cho form (đã làm mờ người, xe) | `python code/evidence.py` → `docs/img/` (chỉ để gửi form, không đưa lên GitHub) |
+| 7 | Xuất `guideline_v0.pdf`, `guideline_v1.pdf` (kèm changelog) và `present.pdf` (5 slide từ `slides/present.html`) | `python code/export_pdf.py` (cần Chrome hoặc Edge) |
 | — | Vẽ nhãn từ XML để xem | `python code/draw_xml.py <file.xml> <clip>` |
 | — | Test tính tay các chỉ số | `python code/test_metrics.py` |
 
@@ -58,11 +59,11 @@ Tên nhóm trong tên file mặc định là `DaiTuongTL` (đổi bằng biến 
 |---|---|---|
 | Nguồn dữ liệu | [sources.csv](sources.csv) | ✅ |
 | 200 frame + contact sheet | `frames/`, `contact_sheet.jpg` (Drive lớp) | ✅ trên máy / Drive |
-| Guideline v0 / v1 + nhật ký | [guideline/](guideline/), [changelog.md](changelog.md) | v0 ✅ · v1 ✅ (4/4 form Approve) |
+| Guideline v0 / v1 + nhật ký | [guideline/](guideline/), [changelog.md](changelog.md), [guideline_v0.pdf](guideline_v0.pdf), [guideline_v1.pdf](guideline_v1.pdf) | v0 ✅ · v1 ✅ (4/4 form Approve) |
 | Export CVAT | [cvat_export/](cvat_export/) | pre-label 10/10 clip ✅ · project CVAT `Day20-DaiTuongTL-Road` (16 task) ✅ · nhãn Round 1 ✅ |
 | Báo cáo pre-label | [prelabel_report.md](prelabel_report.md) | ✅ |
-| Báo cáo đồng thuận | [iaa_report.md](iaa_report.md) | v0 ✅ · v1 sau Task 6 |
+| Báo cáo đồng thuận | [iaa_report.md](iaa_report.md) | v0 ✅ · v1 ✅ |
 | Edge case + form | [edge_cases.csv](edge_cases.csv), [guideline/forms_task5.md](guideline/forms_task5.md) | 13 ca · 4 form CR-DaiTuongTL-01…04 |
-| Phiếu QC 2 + memo | `qc2_sheet.csv`, `decision.md` | sau Task 6 |
-| Slide | `present.pdf` | sau Task 7 |
+| Phiếu QC 2 + memo | [qc2_sheet.csv](qc2_sheet.csv), [decision.md](decision.md) | ✅ 64 nhãn · Rework → sửa 4 track → **Release** |
+| Slide | `present.pdf` (Drive lớp, không đưa lên repo vì có ảnh cắt từ video), nguồn [slides/present.html](slides/present.html) | ✅ |
 | Code | [code/](code/) | ✅ |

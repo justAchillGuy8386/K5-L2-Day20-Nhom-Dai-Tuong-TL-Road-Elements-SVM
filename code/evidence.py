@@ -23,7 +23,16 @@ CASES = [
     ("CR02", "c03", "c03_ann1", [1, 5], (380, 180, 900, 300), 2),
     ("CR03", "c02", "c02_ann", [12, 14, 16, 18, 20], (0, 330, 1280, 720), 1),
     ("CR04", "c08", "c08_ann1", [1, 10, 18], (0, 300, 1280, 720), 1),
+    # ảnh cho slide (present.pdf)
+    ("SL1_c03", "c03", "c03_ann1", [5], None, 0.5),
+    ("SL1_c07", "c07", "c07_ann", [10], None, 0.5),
+    ("SL1_c08", "c08", "c08_ann1", [10], None, 0.5),
+    ("SL1_c09", "c09", "c09_ann", [1], None, 0.5),
+    ("SL4_c08", "c08", "c08_ann1", [1, 18], (0, 400, 760, 720), 1),
+    ("SL4_c06", "c06", "c06_ann", [9, 10, 11, 13], (820, 180, 1040, 440), 1.4),
 ]
+
+COLS = {"SL4_c08": 1}  # bố cục ảnh slide 4 (dọc cho vừa thẻ)
 
 
 def blur_people_vehicles(model, im):
@@ -63,20 +72,21 @@ def main():
         for f in frames:
             im = Image.open(FRAMES_DIR / clip / frame_name(clip, f)).convert("RGB")
             im = blur_people_vehicles(model, im)
-            draw_labels(im, tracks, f)
+            if not cr.startswith("SL1"):
+                draw_labels(im, tracks, f)
             c = im.crop(box) if box else im
-            c = c.resize((c.width * k, c.height * k))
+            c = c.resize((round(c.width * k), round(c.height * k)))
             d = ImageDraw.Draw(c)
             d.rectangle([0, 0, 70, 22], fill=(0, 0, 0))
             d.text((6, 5), f"{clip} f{f:02d}", fill=(255, 255, 0))
             tiles.append(c)
-        cols = len(tiles) if tiles[0].width * len(tiles) <= 2600 else 2
+        cols = COLS.get(cr) or (len(tiles) if tiles[0].width * len(tiles) <= 2600 else 2)
         rows = -(-len(tiles) // cols)
         w, h = tiles[0].size
         sheet = Image.new("RGB", (w * cols, h * rows), (0, 0, 0))
         for i, t in enumerate(tiles):
             sheet.paste(t, ((i % cols) * w, (i // cols) * h))
-        path = OUT / f"{cr}_{clip}_blurred.jpg"
+        path = OUT / (f"{cr}_blurred.jpg" if cr.startswith("SL") else f"{cr}_{clip}_blurred.jpg")
         sheet.save(path, quality=88)
         print(path.relative_to(ROOT))
 

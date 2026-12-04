@@ -33,3 +33,6 @@ Lab_Day_20.html
 
 # Profile trình duyệt dùng cho CVAT (có cookie), không đưa lên git
 .cvat_browser/
+
+# Slide có ảnh cắt từ video (đã làm mờ) -> chỉ nộp lên Drive lớp, không đưa lên repo public
+present.pdf

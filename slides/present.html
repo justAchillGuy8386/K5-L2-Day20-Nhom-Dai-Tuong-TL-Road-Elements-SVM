@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Day 20 · Đại Tướng TL · Road elements</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: #1d2530; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { width: 1280px; height: 720px; padding: 40px 56px 52px; position: relative; overflow: hidden; page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+.slide:last-child { page-break-after: auto; break-after: auto; }
+.kicker { font-size: 15px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #4a7bb7; margin-bottom: 4px; }
+h1 { font-size: 34px; margin: 0 0 18px; color: #12355b; line-height: 1.15; }
+.foot { position: absolute; left: 56px; right: 56px; bottom: 18px; display: flex; justify-content: space-between; font-size: 13px; color: #7a8796; border-top: 1px solid #e1e6ec; padding-top: 7px; }
+.cols { display: flex; gap: 28px; flex: 1; min-height: 0; }
+.col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+ul { margin: 0; padding-left: 20px; font-size: 18px; line-height: 1.45; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 16.5px; }
+th, td { border-bottom: 1px solid #dde3ea; padding: 6px 9px; text-align: left; vertical-align: top; }
+th { background: #eef2f6; color: #12355b; font-weight: 600; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.big { font-size: 44px; font-weight: 700; color: #12355b; line-height: 1; }
+.stat { display: flex; gap: 14px; }
+.stat > div { flex: 1; background: #f3f6fa; border-radius: 8px; padding: 12px 14px; }
+.stat .lbl { font-size: 14px; color: #5d6b7a; margin-top: 6px; }
+.note { font-size: 14.5px; color: #5d6b7a; line-height: 1.4; }
+.warn { background: #fff7e6; border-left: 4px solid #e0a100; padding: 8px 12px; font-size: 15px; line-height: 1.4; border-radius: 0 6px 6px 0; }
+.fill { background: #fff3b0; }
+.thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.thumbs figure { margin: 0; }
+.thumbs img { width: 100%; display: block; border-radius: 4px; }
+.thumbs figcaption { font-size: 13px; color: #5d6b7a; margin-top: 2px; }
+.flow { display: flex; align-items: stretch; gap: 0; margin-top: 4px; }
+.flow div { flex: 1; background: #eef2f6; padding: 8px 6px; font-size: 14px; text-align: center; line-height: 1.25; position: relative; margin-right: 14px; border-radius: 4px; }
+.flow div:after { content: "›"; position: absolute; right: -12px; top: 50%; transform: translateY(-50%); color: #4a7bb7; font-size: 22px; font-weight: 700; }
+.flow div:last-child { margin-right: 0; background: #12355b; color: #fff; }
+.flow div:last-child:after { content: ""; }
+.flow b { display: block; font-size: 15px; }
+.case { flex: 1; border: 1px solid #dde3ea; border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.case h2 { margin: 0; font-size: 20px; color: #12355b; }
+.case img { width: 100%; border-radius: 4px; display: block; }
+.case dl { margin: 0; display: grid; grid-template-columns: 92px 1fr; gap: 3px 10px; font-size: 15px; line-height: 1.35; }
+.case dt { color: #5d6b7a; font-weight: 600; }
+.case dd { margin: 0; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 14px; font-weight: 600; background: #e3f4e8; color: #1c6b34; }
+.badge.red { background: #fde8e6; color: #a3271c; }
+.decision { background: #12355b; color: #fff; border-radius: 10px; padding: 16px 20px; }
+.decision .big { color: #fff; }
+.lesson { background: #f3f6fa; border-left: 4px solid #4a7bb7; padding: 10px 14px; font-size: 17px; line-height: 1.45; border-radius: 0 6px 6px 0; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Dữ liệu và pre-label -->
+<section class="slide">
+  <div class="kicker">1 · Dữ liệu và pre-label</div>
+  <h1>10 clip giao thông Việt Nam, 200 frame, đủ 4 loại cảnh</h1>
+  <div class="cols">
+    <div class="col">
+      <table>
+        <tr><th>Loại cảnh</th><th>Clip</th><th class="num">Số clip</th></tr>
+        <tr><td>Giao lộ có đèn</td><td><b>c03</b>, c04, c06</td><td class="num">3</td></tr>
+        <tr><td>Hẻm, vạch mờ, xe máy che</td><td>c01, c02, <b>c08</b></td><td class="num">3</td></tr>
+        <tr><td>Vạch rõ</td><td>c07, c10</td><td class="num">2</td></tr>
+        <tr><td>Nhiều biển (giá long môn)</td><td>c05, c09</td><td class="num">2</td></tr>
+      </table>
+      <ul>
+        <li><b>Nguồn:</b> 2 Creative Commons (c01, c02 cùng video gốc, coach xác nhận) · 8 YouTube giấy phép chuẩn, coach duyệt dùng trong lớp</li>
+        <li><b>Điều kiện:</b> 7 ngày · 2 chiều tối · 1 đêm · overlap clip in đậm (c03, c08)</li>
+        <li><b>Loại clip:</b> 0. Dời điểm cắt c01, c03 vì video gốc đứng hình (tránh frame trùng, QCD-27)</li>
+      </ul>
+      <table>
+        <tr><th>Pre-label YOLO11n (COCO, CPU) · clip c06</th><th class="num">Track</th><th class="num">Tỉ lệ</th></tr>
+        <tr><td>Giữ nguyên</td><td class="num">1/7</td><td class="num">14%</td></tr>
+        <tr><td>Sửa (nối track vỡ, sửa màu đèn)</td><td class="num">3/7</td><td class="num">43%</td></tr>
+        <tr><td>Xoá (box thừa, bảng đếm ngược)</td><td class="num">3/7</td><td class="num">43%</td></tr>
+        <tr><td>Bỏ sót (người vẽ thêm)</td><td class="num">4</td><td class="num"></td></tr>
+      </table>
+      <div class="note">Model chỉ có lớp đèn và biển STOP: không bắt được biển Việt Nam nào; 7 lớp mặt đường vẽ tay.</div>
+    </div>
+    <div class="col" style="flex:0 0 470px">
+      <div class="thumbs">
+        <figure><img src="../docs/img/SL1_c03_blurred.jpg"><figcaption>c03 · giao lộ có đèn (overlap)</figcaption></figure>
+        <figure><img src="../docs/img/SL1_c08_blurred.jpg"><figcaption>c08 · dưới cầu cạn, xe máy che (overlap)</figcaption></figure>
+        <figure><img src="../docs/img/SL1_c07_blurred.jpg"><figcaption>c07 · vạch rõ, mũi tên</figcaption></figure>
+        <figure><img src="../docs/img/SL1_c09_blurred.jpg"><figcaption>c09 · giá long môn, chiều tối</figcaption></figure>
+      </div>
+      <div class="note">Ảnh đã làm mờ toàn bộ người và xe (biển số, mặt người).</div>
+    </div>
+  </div>
+  <div class="foot"><span>Nhóm Đại Tướng TL · Day 20 · Road elements (Road v2.0, 9 lớp)</span><span>1 / 5</span></div>
+</section>
+
+<!-- 2 · Quy trình và phân vai -->
+<section class="slide">
+  <div class="kicker">2 · Quy trình và phân vai</div>
+  <h1>Hai vòng gán, đổi vai giữa hai vòng, mọi thay đổi quy tắc đi qua form</h1>
+  <div class="flow">
+    <div><b>Thu thập</b>10 × 20 frame<br>sources.csv</div>
+    <div><b>Pre-label</b>YOLO11n<br>thử trên c06</div>
+    <div><b>Round 1</b>CVAT local<br>16 task</div>
+    <div><b>Đồng thuận v0</b>F1, kappa,<br>ID switch, flicker</div>
+    <div><b>4 form</b>coach duyệt<br>→ guideline v1</div>
+    <div><b>Round 2</b>sửa overlap<br>chốt team-gold</div>
+    <div><b>Phiếu QC 2</b>64 nhãn<br>Rework → sửa</div>
+    <div><b>Release</b>memo<br>quyết định</div>
+  </div>
+  <div class="cols" style="margin-top:18px">
+    <div class="col">
+      <table>
+        <tr><th>Vai</th><th>Round 1</th><th>Round 2</th><th>Việc chính</th></tr>
+        <tr><td>Data lead</td><td class="fill">‹tên›</td><td class="fill">‹tên›</td><td>sources.csv, cắt frame, tạo task CVAT, kiểm QCD</td></tr>
+        <tr><td>Người gán (ann1–3)</td><td class="fill">‹tên› · ‹tên› · ‹tên›</td><td class="fill">‹tên› · ‹tên› · ‹tên›</td><td>gán overlap c03, c08 và 8 clip riêng</td></tr>
+        <tr><td>Reviewer</td><td class="fill">‹tên›</td><td class="fill">‹tên›</td><td>chốt team-gold, chấm Phiếu QC 2</td></tr>
+        <tr><td>Guideline owner</td><td class="fill">‹tên›</td><td class="fill">‹tên›</td><td>guideline v0 → v1, gửi form, changelog</td></tr>
+      </table>
+    </div>
+    <div class="col" style="flex:0 0 400px">
+      <ul>
+        <li>Overlap <b>c03</b> và <b>c08</b>: 3 task gán (ann1–3) + 1 task team-gold mỗi clip</li>
+        <li>Nhãn nối thành track (CVAT for video 1.1); keyframe f01, f06, f11, f16, f20</li>
+        <li>Đo bằng code của nhóm: <code>iaa.py</code>, <code>track_qc.py</code>, <code>qc_sample.py</code>, <code>decide.py</code> (8 bài test tính tay)</li>
+        <li>Không sửa guideline bằng lời: 4 thay đổi = 4 form CR-DaiTuongTL-01…04</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Nhóm Đại Tướng TL · Day 20</span><span>2 / 5</span></div>
+</section>
+
+<!-- 3 · Đồng thuận -->
+<section class="slide">
+  <div class="kicker">3 · Đồng thuận trên 2 overlap clip (c03, c08)</div>
+  <h1>Đồng thuận v0 → v1 và F1 so với team-gold</h1>
+  <div class="cols">
+    <div class="col">
+      <table>
+        <tr><th>Chỉ số</th><th class="num">v0</th><th class="num">v1</th><th>Ngưỡng</th></tr>
+        <tr><td>F1 (IoU ≥ 0,5)</td><td class="num">1,00</td><td class="num">1,00</td><td>gần 1</td></tr>
+        <tr><td>Cohen's kappa (thuộc tính)</td><td class="num">1,00</td><td class="num">1,00</td><td>≥ 0,8 tốt</td></tr>
+        <tr><td>Độ lệch đường vạch</td><td class="num">0 px</td><td class="num">0 px</td><td>≤ 5 px</td></tr>
+        <tr><td>ID switch</td><td class="num">0</td><td class="num">0</td><td>thấp</td></tr>
+        <tr><td>Flicker</td><td class="num">0</td><td class="num">0</td><td>thấp</td></tr>
+        <tr><td><b>F1 so với team-gold</b></td><td class="num">—</td><td class="num"><b>1,00</b></td><td>≥ 0,85</td></tr>
+      </table>
+      <div class="warn"><b>Đọc số liệu:</b> ở cả hai vòng, 3 bản ann của c03 và c08 giống hệt nhau, nên F1 và kappa đều 1,00 và không có chỗ bất đồng để phân tích. Các ca khó cho Task 5 vì vậy lấy từ edge-case log (13 ca), không lấy từ bảng đồng thuận.</div>
+    </div>
+    <div class="col" style="flex:0 0 470px">
+      <table>
+        <tr><th>Round 1 → Round 2 (guideline v1)</th><th>Form</th></tr>
+        <tr><td><b>c08</b> mép đường trái: <code>curb_type</code> f01–f17 <code>painted_kerb</code> → <code>kerb</code>, f18–f20 giữ <code>painted_kerb</code></td><td>CR-04</td></tr>
+        <tr><td><b>c03 team-gold</b>: bỏ 18 track pre-label (có track bảng đếm ngược 20 box), thay bằng 16 track đã chốt</td><td>CR-02</td></tr>
+        <tr><td><b>c03 ann1–3</b>: không đổi</td><td>—</td></tr>
+      </table>
+      <div class="stat">
+        <div><div class="big">16</div><div class="lbl">track mỗi bản c03 (7 lớp)</div></div>
+        <div><div class="big">3</div><div class="lbl">track mỗi bản c08 (mép, vùng chạy, biển)</div></div>
+      </div>
+      <div class="note">Cách tính: ghép cặp theo IoU ≥ 0,5 trong từng frame, polyline vẽ thành dải 12 px; kappa tính riêng từng thuộc tính rồi lấy trung bình; ID switch đếm hai chiều.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Nhóm Đại Tướng TL · Day 20 · chi tiết: iaa_report.md</span><span>3 / 5</span></div>
+</section>
+
+<!-- 4 · Edge case -->
+<section class="slide">
+  <div class="kicker">4 · Edge case và form đề xuất</div>
+  <h1>2 ca tiêu biểu: thuộc tính thay đổi theo thời gian</h1>
+  <div class="cols">
+    <div class="case">
+      <h2>EC10 · Đèn LED tối 2–3 frame (c06 f10–f12) <span class="badge">CR-01 · Approve</span></h2>
+      <img src="../docs/img/SL4_c06_blurred.jpg" style="max-height:205px;object-fit:contain">
+      <div class="note" style="margin-top:-4px">f09 sáng · f10–f11 tối · f13 sáng lại (nhãn đã theo v1: giữ <code>red</code> / <code>green</code>)</div>
+      <dl>
+        <dt>Vấn đề</dt><dd>Camera bắt nhịp nhấp nháy LED: đèn tối rồi sáng lại cùng màu. Người gán ghi <code>off</code> → bị tính flicker (QCV-22).</dd>
+        <dt>Quy tắc v1</dt><dd>Tối ≤ 3 frame giữa hai frame cùng màu → giữ màu đó; chỉ gán <code>off</code> khi tối &gt; 3 frame.</dd>
+        <dt>Ảnh hưởng</dt><dd>c06: 2 track, 7 frame đổi <code>off</code> → màu. Loại D ghi vào note của sources.csv.</dd>
+      </dl>
+    </div>
+    <div class="case">
+      <h2>EC12 · Mép đường đổi loại dọc clip (c08) <span class="badge">CR-04 · Approve</span></h2>
+      <img src="../docs/img/SL4_c08_blurred.jpg" style="max-height:205px;object-fit:contain">
+      <div class="note" style="margin-top:-4px">trên: f01 (bó vỉa bê tông) · dưới: f18 (bó vỉa sơn đỏ-trắng)</div>
+      <dl>
+        <dt>Vấn đề</dt><dd>f01: đoạn gần camera là bó vỉa bê tông; f18: bó vỉa sơn đỏ-trắng. Round 1 gán <code>painted_kerb</code> cả 20 frame. Ba cách đọc: 1 giá trị, tách track, đổi theo frame.</dd>
+        <dt>Quy tắc v1</dt><dd>Giữ 1 track; <code>curb_type</code> theo đoạn ở nửa dưới ảnh; đổi khi loại mới chiếm quá nửa.</dd>
+        <dt>Ảnh hưởng</dt><dd>c08: 1 track mỗi bản; Round 2 đổi f01–f17 thành <code>kerb</code>.</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="note" style="margin-top:10px">4/4 form được Approve: CR-01 đèn tối · CR-02 bảng đếm ngược không gán · CR-03 sơn mờ chỉ gán khi xác định được thuộc tính · CR-04 mép đổi loại. Edge-case log: 13 ca (A–D), ảnh đã làm mờ.</div>
+  <div class="foot"><span>Nhóm Đại Tướng TL · Day 20 · chi tiết: edge_cases.csv, guideline/forms_task5.md</span><span>4 / 5</span></div>
+</section>
+
+<!-- 5 · Quyết định -->
+<section class="slide">
+  <div class="kicker">5 · Phiếu QC 2 và quyết định</div>
+  <h1>Vòng 1 ra Rework, sửa 4 track, vòng 2 Release</h1>
+  <div class="cols">
+    <div class="col">
+      <table>
+        <tr><th>Phiếu QC 2 · 64 nhãn từ 8 clip riêng</th><th class="num">Vòng 1</th><th class="num">Sau sửa</th></tr>
+        <tr><td>Lỗi nặng</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Lỗi chính</td><td class="num"><b>5 (7,8%)</b></td><td class="num"><b>0 (0%)</b></td></tr>
+        <tr><td>Lỗi nhẹ</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Lỗi dữ liệu QCD-25…27</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Quyết định</td><td class="num"><span class="badge red">Rework</span></td><td class="num"><span class="badge">Release</span></td></tr>
+      </table>
+      <table>
+        <tr><th>5 lỗi chính ở vòng 1</th><th class="num">Mẫu</th></tr>
+        <tr><td>Đèn mũi tên xanh gán <code>shape=circle</code> (c09)</td><td class="num">2</td></tr>
+        <tr><td>Biển hiệu lệnh chia làn gán <code>group=unknown</code> (c06)</td><td class="num">1</td></tr>
+        <tr><td>Đèn tối frame cuối gán <code>off</code>, trái CR-01 (c06)</td><td class="num">1</td></tr>
+        <tr><td>Vạch qua đường bị xe che, thiếu <code>occluded</code> (c04)</td><td class="num">1</td></tr>
+      </table>
+    </div>
+    <div class="col" style="flex:0 0 470px">
+      <div class="decision">
+        <div style="font-size:15px;opacity:.8">Quyết định</div>
+        <div class="big" style="margin:4px 0 6px">Release</div>
+        <div style="font-size:15px;line-height:1.4">0 lỗi nặng · lỗi chính 0% ≤ 5% · không còn ca chờ coach duyệt</div>
+      </div>
+      <div class="lesson"><b>Bài học:</b> 4/5 lỗi nằm ở <b>thuộc tính</b>, không nằm ở hình vẽ. Hình vẽ khớp không có nghĩa nhãn đúng; guideline cần ảnh ví dụ cho từng giá trị thuộc tính (đèn tròn và mũi tên, nhóm biển) và ngưỡng frame cụ thể cho quy tắc theo thời gian.</div>
+      <div class="note"><b>Rủi ro còn lại:</b> đồng thuận 1,00 chưa phản ánh gán độc lập; 8/10 clip YouTube chỉ dùng trong lớp; c01, c02 cùng video gốc; lỗi thuộc tính có thể còn ở track chưa lấy mẫu.</div>
+    </div>
+  </div>
+  <div class="foot"><span>Nhóm Đại Tướng TL · Day 20 · chi tiết: qc2_sheet.csv, decision.md</span><span>5 / 5</span></div>
+</section>
+
+</body>
+</html>
