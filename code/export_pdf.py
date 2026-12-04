@@ -76,6 +76,8 @@ def present():
     team_file = ROOT / "slides" / "team.json"
     team = json.loads(team_file.read_text(encoding="utf-8")) if team_file.exists() else {}
     for k, v in team.items():
+        if isinstance(v, list):  # bảng: mỗi phần tử là một hàng
+            v = "\n".join("        <tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in v)
         html = html.replace("{{" + k + "}}", v)
     html = re.sub(r"\{\{\w+\}\}", "‹tên›", html)
     tmp = src.with_name("_present_build.html")

@@ -48,6 +48,8 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .badge.red { background: #fde8e6; color: #a3271c; }
 .decision { background: #12355b; color: #fff; border-radius: 10px; padding: 16px 20px; }
 .decision .big { color: #fff; }
+.team td, .team th { font-size: 14.5px; padding: 5px 8px; }
+.team td:first-child { white-space: nowrap; font-weight: 600; }
 .lesson { background: #f3f6fa; border-left: 4px solid #4a7bb7; padding: 10px 14px; font-size: 17px; line-height: 1.45; border-radius: 0 6px 6px 0; }
 </style>
 </head>
@@ -107,14 +109,11 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
     <div><b>Phiếu QC 2</b>64 nhãn<br>Rework → sửa</div>
     <div><b>Release</b>memo<br>quyết định</div>
   </div>
-  <div class="cols" style="margin-top:18px">
-    <div class="col">
-      <table>
-        <tr><th>Vai</th><th>Thành viên</th><th>Việc chính</th></tr>
-        <tr><td>Người gán nhãn (ann1–3)</td><td>{{annotators}}</td><td>gán overlap c03, c08 và 8 clip riêng; sửa pre-label; Round 2 sửa theo v1</td></tr>
-        <tr><td>Reviewer</td><td>{{reviewer}}</td><td>chốt team-gold c03, c08; chấm Phiếu QC 2 (64 nhãn); yêu cầu Rework 4 track</td></tr>
-        <tr><td>Guideline owner</td><td>{{guideline_owner}}</td><td>guideline v0 → v1, 4 form CR-01…04, changelog</td></tr>
-        <tr><td>Data lead (người gán kiêm)</td><td>{{data_lead}}</td><td>sources.csv, cắt frame, tạo 16 task CVAT, kiểm QCD-25…27</td></tr>
+  <div class="cols" style="margin-top:16px">
+    <div class="col" style="flex:1.9">
+      <table class="team">
+        <tr><th>Thành viên</th><th>Vai</th><th>Việc cụ thể</th></tr>
+{{team_rows}}
       </table>
     </div>
     <div class="col" style="flex:0 0 400px">
