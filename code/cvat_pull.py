@@ -25,7 +25,9 @@ def export_xml(cv: Cvat, tid: int) -> bytes:
     r = cv.s.get(url, timeout=300)
     r.raise_for_status()
     with zipfile.ZipFile(io.BytesIO(r.content)) as z:
-        return z.read("annotations.xml")
+        xml = z.read("annotations.xml")
+    # repo public: bỏ email chủ task / người được giao (thông tin cá nhân) khỏi file export
+    return re.sub(rb"<email>[^<]*</email>", b"<email></email>", xml)
 
 
 def main(only):
