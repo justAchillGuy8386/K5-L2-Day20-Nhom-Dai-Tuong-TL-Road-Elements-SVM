@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>62</id>
+      <name>DaiTuongTL_c03_gold</name>
+      <size>20</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-04 08:36:47.889389+00:00</created>
+      <updated>2026-12-04 08:36:51.521991+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>62</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>http://localhost:8080/api/tasks/62/dataset/export/api/jobs/62</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>khanhtcbn</username>
+        <email></email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#ffd400</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>line_type</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>dashed</default_value>
+              <values>dashed
+solid
+double_solid
+solid_dashed
+unknown</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#ff9500</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>curb_type</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>kerb</default_value>
+              <values>kerb
+painted_kerb
+median_barrier
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#2ecc71</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>crosswalk</name>
+          <color>#bf5af2</color>
+          <type>polygon</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>stop_line</name>
+          <color>#ffffff</color>
+          <type>polyline</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>road_arrow</name>
+          <color>#64d2ff</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>direction</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>straight</default_value>
+              <values>straight
+left
+right
+straight_left
+straight_right
+u_turn
+unknown</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_text</name>
+          <color>#ac8e68</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>content</name>
+              <mutable>False</mutable>
+              <input_type>text</input_type>
+              <default_value>?</default_value>
+              <values>?</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#ff3b30</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+red
+yellow
+green
+off</values>
+            </attribute>
+            <attribute>
+              <name>shape</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>circle</default_value>
+              <values>circle
+arrow</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#0a84ff</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+cam
+nguy_hiem
+hieu_lenh
+chi_dan
+phu</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-12-04 11:20:06.534976+00:00</dumped>
+  </meta>
+  <track id="0" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="624.39" ytl="236.09" xbr="659.70" ybr="260.01" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="626.54" ytl="228.39" xbr="659.23" ybr="252.91" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="627.51" ytl="220.82" xbr="665.35" ybr="247.12" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="626.99" ytl="214.68" xbr="668.08" ybr="242.20" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="632.39" ytl="206.47" xbr="670.98" ybr="236.34" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="633.82" ytl="201.43" xbr="675.31" ybr="230.02" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="634.65" ytl="191.52" xbr="678.04" ybr="223.00" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="635.72" ytl="183.93" xbr="682.21" ybr="216.78" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="638.94" ytl="176.68" xbr="685.02" ybr="209.31" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="640.22" ytl="166.52" xbr="686.22" ybr="200.52" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="642.28" ytl="157.93" xbr="693.11" ybr="193.40" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="642.68" ytl="149.69" xbr="696.49" ybr="187.16" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="647.41" ytl="141.18" xbr="700.54" ybr="176.62" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="649.13" ytl="129.72" xbr="704.83" ybr="167.34" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="650.86" ytl="118.27" xbr="709.12" ybr="158.06" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="652.51" ytl="107.27" xbr="713.85" ybr="150.22" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="655.48" ytl="96.16" xbr="717.63" ybr="140.26" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="656.04" ytl="84.23" xbr="720.70" ybr="130.26" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="18" keyframe="1" outside="0" occluded="0" xtl="657.89" ytl="72.21" xbr="727.34" ybr="120.36" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="657.73" ytl="58.96" xbr="728.19" ybr="109.16" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="1" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="460.12" ytl="234.98" xbr="486.46" ybr="250.81" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="452.15" ytl="225.59" xbr="487.29" ybr="242.79" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="445.70" ytl="218.05" xbr="484.01" ybr="236.55" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="442.97" ytl="212.92" xbr="481.00" ybr="230.27" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="437.94" ytl="204.81" xbr="478.71" ybr="224.04" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="435.20" ytl="197.70" xbr="472.35" ybr="216.62" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="428.69" ytl="189.09" xbr="469.77" ybr="207.71" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="422.12" ytl="181.44" xbr="467.32" ybr="200.74" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="420.71" ytl="174.50" xbr="462.88" ybr="194.42" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="412.43" ytl="164.27" xbr="448.84" ybr="185.73" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="407.30" ytl="154.92" xbr="455.32" ybr="177.92" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="402.76" ytl="146.70" xbr="448.61" ybr="168.01" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="395.84" ytl="134.52" xbr="447.35" ybr="158.74" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="391.92" ytl="125.04" xbr="442.39" ybr="150.54" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="383.21" ytl="113.53" xbr="437.67" ybr="138.01" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="374.66" ytl="101.99" xbr="431.71" ybr="129.81" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="371.83" ytl="90.24" xbr="426.83" ybr="119.16" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="362.06" ytl="78.41" xbr="421.48" ybr="105.23" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="18" keyframe="1" outside="0" occluded="0" xtl="354.76" ytl="65.45" xbr="413.88" ybr="96.83" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="342.53" ytl="52.54" xbr="409.05" ybr="85.31" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="2" label="traffic_light" source="file">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="271.91" ytl="391.22" xbr="286.78" ybr="417.20" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="1" occluded="0" xtl="271.91" ytl="391.22" xbr="286.78" ybr="417.20" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="3" label="traffic_light" source="file">
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="856.51" ytl="318.03" xbr="877.21" ybr="346.01" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="865.33" ytl="313.78" xbr="887.25" ybr="367.87" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="0" occluded="0" xtl="876.28" ytl="310.37" xbr="899.01" ybr="367.41" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="886.56" ytl="305.16" xbr="909.48" ybr="365.50" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="899.79" ytl="300.50" xbr="920.52" ybr="358.64" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="910.16" ytl="297.56" xbr="931.26" ybr="356.86" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="920.19" ytl="293.33" xbr="945.58" ybr="356.38" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="932.86" ytl="289.93" xbr="957.52" ybr="355.24" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="945.18" ytl="282.49" xbr="968.54" ybr="346.47" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="0" occluded="0" xtl="955.36" ytl="281.70" xbr="979.72" ybr="348.81" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="1" occluded="0" xtl="955.36" ytl="281.70" xbr="979.72" ybr="348.81" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="4" label="traffic_light" source="file">
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="566.83" ytl="230.73" xbr="591.97" ybr="247.39" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="568.13" ytl="223.63" xbr="592.12" ybr="241.21" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="569.42" ytl="216.52" xbr="592.26" ybr="235.04" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="570.72" ytl="209.42" xbr="592.41" ybr="228.86" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="5" keyframe="0" outside="0" occluded="0" xtl="570.04" ytl="202.09" xbr="592.68" ybr="221.46" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="569.36" ytl="194.76" xbr="592.96" ybr="214.05" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="559.25" ytl="187.05" xbr="593.61" ybr="206.47" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="1" occluded="0" xtl="559.25" ytl="187.05" xbr="593.61" ybr="206.47" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="5" label="traffic_light" source="file">
+    <box frame="2" keyframe="1" outside="0" occluded="0" xtl="700.12" ytl="224.44" xbr="718.99" ybr="246.38" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="3" keyframe="1" outside="1" occluded="0" xtl="700.12" ytl="224.44" xbr="718.99" ybr="246.38" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="6" label="traffic_light" source="file">
+    <box frame="4" keyframe="1" outside="0" occluded="0" xtl="888.05" ytl="305.75" xbr="908.64" ybr="325.37" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="899.56" ytl="301.07" xbr="919.93" ybr="325.52" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="1" occluded="0" xtl="899.56" ytl="301.07" xbr="919.93" ybr="325.52" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="7" label="traffic_light" source="file">
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="719.09" ytl="195.88" xbr="736.83" ybr="220.89" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="7" keyframe="1" outside="0" occluded="0" xtl="721.73" ytl="189.18" xbr="744.32" ybr="216.01" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="8" keyframe="1" outside="0" occluded="0" xtl="725.34" ytl="181.81" xbr="751.72" ybr="210.95" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="731.31" ytl="175.30" xbr="754.18" ybr="198.07" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="1" occluded="0" xtl="731.31" ytl="175.30" xbr="754.18" ybr="198.07" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="8" label="traffic_light" source="file">
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="728.82" ytl="173.53" xbr="795.48" ybr="201.66" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="735.23" ytl="166.87" xbr="779.38" ybr="191.62" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="741.64" ytl="160.20" xbr="763.27" ybr="181.59" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="745.85" ytl="149.43" xbr="814.93" ybr="173.99" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="754.57" ytl="140.72" xbr="823.29" ybr="166.95" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="758.76" ytl="130.08" xbr="831.21" ybr="156.92" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="762.94" ytl="119.44" xbr="839.13" ybr="146.89" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="766.93" ytl="108.25" xbr="846.13" ybr="136.74" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="774.05" ytl="97.74" xbr="855.73" ybr="126.47" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="18" keyframe="1" outside="1" occluded="0" xtl="774.05" ytl="97.74" xbr="855.73" ybr="126.47" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="9" label="traffic_light" source="file">
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="945.55" ytl="283.41" xbr="967.94" ybr="315.70" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="1" occluded="0" xtl="945.55" ytl="283.41" xbr="967.94" ybr="315.70" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="10" label="traffic_light" source="file">
+    <box frame="9" keyframe="1" outside="0" occluded="0" xtl="277.98" ytl="295.12" xbr="293.05" ybr="309.07" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="10" keyframe="1" outside="1" occluded="0" xtl="277.98" ytl="295.12" xbr="293.05" ybr="309.07" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="11" label="traffic_light" source="file">
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="571.75" ytl="143.22" xbr="642.37" ybr="169.42" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="570.99" ytl="134.35" xbr="596.33" ybr="156.97" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="571.09" ytl="121.33" xbr="648.99" ybr="153.30" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="570.81" ytl="113.11" xbr="597.57" ybr="138.31" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="1" occluded="0" xtl="570.81" ytl="113.11" xbr="597.57" ybr="138.31" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="12" label="traffic_light" source="file">
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="753.73" ytl="141.60" xbr="777.70" ybr="165.60" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="1" occluded="0" xtl="753.73" ytl="141.60" xbr="777.70" ybr="165.60" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="13" label="traffic_light" source="file">
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="1021.53" ytl="252.44" xbr="1051.44" ybr="333.87" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="1036.85" ytl="249.52" xbr="1069.36" ybr="330.68" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="1052.05" ytl="242.70" xbr="1084.72" ybr="326.69" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="1067.25" ytl="235.88" xbr="1100.07" ybr="322.71" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="1082.45" ytl="229.06" xbr="1115.43" ybr="318.72" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="14" label="traffic_light" source="file">
+    <box frame="15" keyframe="1" outside="0" occluded="0" xtl="545.82" ytl="113.59" xbr="579.53" ybr="140.35" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="1" occluded="0" xtl="545.82" ytl="113.59" xbr="579.53" ybr="140.35" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="15" label="traffic_light" source="file">
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="770.83" ytl="109.05" xbr="811.16" ybr="134.28" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="1" occluded="0" xtl="770.83" ytl="109.05" xbr="811.16" ybr="134.28" z_order="0">
+      <attribute name="shape">circle</attribute>
+      <attribute name="color">red</attribute>
+    </box>
+  </track>
+  <track id="16" label="traffic_light" source="file">
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="4.34" ytl="119.27" xbr="62.60" ybr="311.36" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="79.71" ytl="169.43" xbr="123.59" ybr="303.92" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="155.08" ytl="219.59" xbr="184.57" ybr="296.48" z_order="0">
+      <attribute name="color">unknown</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="230.45" ytl="269.75" xbr="245.56" ybr="289.04" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+  <track id="17" label="traffic_light" source="file">
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="1082.70" ytl="228.23" xbr="1114.05" ybr="275.23" z_order="0">
+      <attribute name="color">red</attribute>
+      <attribute name="shape">circle</attribute>
+    </box>
+  </track>
+</annotations>

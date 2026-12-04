@@ -1,0 +1,1083 @@
+{
+ "version": "v0",
+ "team": "DaiTuongTL",
+ "clips": {
+  "c03": {
+   "scene": "giao_lo_den",
+   "annotators": [
+    "ann1",
+    "ann2",
+    "ann3"
+   ],
+   "pairs": {
+    "ann1-ann2": {
+     "per_label": {
+      "crosswalk": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "drivable": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "lane": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "road_curb": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "stop_line": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_light": {
+       "tp": 80,
+       "n_a": 80,
+       "n_b": 80,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_sign": {
+       "tp": 80,
+       "n_a": 80,
+       "n_b": 80,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      }
+     },
+     "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 320,
+      "n_a": 320,
+      "n_b": 320
+     },
+     "lane_dev_px": 9.893749045608204e-15,
+     "lane_pairs": 100,
+     "kappa": {
+      "lane.color": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "lane.line_type": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "road_curb.curb_type": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "traffic_light.color": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      },
+      "traffic_light.shape": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      },
+      "traffic_sign.group": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      }
+     },
+     "id_switch": 0,
+     "worst_frames": [
+      [
+       0,
+       "stop_line",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "traffic_light",
+       1.0,
+       4,
+       4
+      ],
+      [
+       0,
+       "crosswalk",
+       1.0,
+       2,
+       2
+      ],
+      [
+       0,
+       "traffic_sign",
+       1.0,
+       4,
+       4
+      ],
+      [
+       0,
+       "drivable",
+       1.0,
+       1,
+       1
+      ]
+     ]
+    },
+    "ann1-ann3": {
+     "per_label": {
+      "crosswalk": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "drivable": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "lane": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "road_curb": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "stop_line": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_light": {
+       "tp": 80,
+       "n_a": 80,
+       "n_b": 80,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_sign": {
+       "tp": 80,
+       "n_a": 80,
+       "n_b": 80,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      }
+     },
+     "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 320,
+      "n_a": 320,
+      "n_b": 320
+     },
+     "lane_dev_px": 9.893749045608204e-15,
+     "lane_pairs": 100,
+     "kappa": {
+      "lane.color": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "lane.line_type": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "road_curb.curb_type": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "traffic_light.color": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      },
+      "traffic_light.shape": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      },
+      "traffic_sign.group": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      }
+     },
+     "id_switch": 0,
+     "worst_frames": [
+      [
+       0,
+       "stop_line",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "traffic_light",
+       1.0,
+       4,
+       4
+      ],
+      [
+       0,
+       "crosswalk",
+       1.0,
+       2,
+       2
+      ],
+      [
+       0,
+       "traffic_sign",
+       1.0,
+       4,
+       4
+      ],
+      [
+       0,
+       "drivable",
+       1.0,
+       1,
+       1
+      ]
+     ]
+    },
+    "ann2-ann3": {
+     "per_label": {
+      "crosswalk": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "drivable": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "lane": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "road_curb": {
+       "tp": 40,
+       "n_a": 40,
+       "n_b": 40,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "stop_line": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_light": {
+       "tp": 80,
+       "n_a": 80,
+       "n_b": 80,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_sign": {
+       "tp": 80,
+       "n_a": 80,
+       "n_b": 80,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      }
+     },
+     "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 320,
+      "n_a": 320,
+      "n_b": 320
+     },
+     "lane_dev_px": 9.893749045608204e-15,
+     "lane_pairs": 100,
+     "kappa": {
+      "lane.color": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "lane.line_type": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "road_curb.curb_type": {
+       "kappa": 1.0,
+       "n": 40,
+       "agree": 40
+      },
+      "traffic_light.color": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      },
+      "traffic_light.shape": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      },
+      "traffic_sign.group": {
+       "kappa": 1.0,
+       "n": 80,
+       "agree": 80
+      }
+     },
+     "id_switch": 0,
+     "worst_frames": [
+      [
+       0,
+       "stop_line",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "traffic_light",
+       1.0,
+       4,
+       4
+      ],
+      [
+       0,
+       "crosswalk",
+       1.0,
+       2,
+       2
+      ],
+      [
+       0,
+       "traffic_sign",
+       1.0,
+       4,
+       4
+      ],
+      [
+       0,
+       "drivable",
+       1.0,
+       1,
+       1
+      ]
+     ]
+    }
+   },
+   "flicker": {
+    "ann1": 0,
+    "ann2": 0,
+    "ann3": 0
+   },
+   "vs_gold": {
+    "ann1": {
+     "per_label": {
+      "crosswalk": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "drivable": {
+       "tp": 0,
+       "n_a": 20,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "lane": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "road_curb": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "stop_line": {
+       "tp": 0,
+       "n_a": 20,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "traffic_light": {
+       "tp": 45,
+       "n_a": 80,
+       "n_b": 93,
+       "precision": 0.5625,
+       "recall": 0.4838709677419355,
+       "f1": 0.5202312138728324
+      },
+      "traffic_sign": {
+       "tp": 0,
+       "n_a": 80,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      }
+     },
+     "overall": {
+      "precision": 0.140625,
+      "recall": 0.4838709677419355,
+      "f1": 0.21791767554479421,
+      "tp": 45,
+      "n_a": 320,
+      "n_b": 93
+     },
+     "lane_dev_px": null,
+     "lane_pairs": 0,
+     "kappa": {
+      "traffic_light.color": {
+       "kappa": 0.0,
+       "n": 45,
+       "agree": 41
+      },
+      "traffic_light.shape": {
+       "kappa": 1.0,
+       "n": 45,
+       "agree": 45
+      }
+     },
+     "id_switch": 1,
+     "worst_frames": [
+      [
+       0,
+       "drivable",
+       0.0,
+       1,
+       0
+      ],
+      [
+       0,
+       "stop_line",
+       0.0,
+       1,
+       0
+      ],
+      [
+       0,
+       "lane",
+       0.0,
+       2,
+       0
+      ],
+      [
+       0,
+       "crosswalk",
+       0.0,
+       2,
+       0
+      ],
+      [
+       0,
+       "road_curb",
+       0.0,
+       2,
+       0
+      ]
+     ]
+    },
+    "ann2": {
+     "per_label": {
+      "crosswalk": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "drivable": {
+       "tp": 0,
+       "n_a": 20,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "lane": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "road_curb": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "stop_line": {
+       "tp": 0,
+       "n_a": 20,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "traffic_light": {
+       "tp": 45,
+       "n_a": 80,
+       "n_b": 93,
+       "precision": 0.5625,
+       "recall": 0.4838709677419355,
+       "f1": 0.5202312138728324
+      },
+      "traffic_sign": {
+       "tp": 0,
+       "n_a": 80,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      }
+     },
+     "overall": {
+      "precision": 0.140625,
+      "recall": 0.4838709677419355,
+      "f1": 0.21791767554479421,
+      "tp": 45,
+      "n_a": 320,
+      "n_b": 93
+     },
+     "lane_dev_px": null,
+     "lane_pairs": 0,
+     "kappa": {
+      "traffic_light.color": {
+       "kappa": 0.0,
+       "n": 45,
+       "agree": 41
+      },
+      "traffic_light.shape": {
+       "kappa": 1.0,
+       "n": 45,
+       "agree": 45
+      }
+     },
+     "id_switch": 1,
+     "worst_frames": [
+      [
+       0,
+       "drivable",
+       0.0,
+       1,
+       0
+      ],
+      [
+       0,
+       "stop_line",
+       0.0,
+       1,
+       0
+      ],
+      [
+       0,
+       "lane",
+       0.0,
+       2,
+       0
+      ],
+      [
+       0,
+       "crosswalk",
+       0.0,
+       2,
+       0
+      ],
+      [
+       0,
+       "road_curb",
+       0.0,
+       2,
+       0
+      ]
+     ]
+    },
+    "ann3": {
+     "per_label": {
+      "crosswalk": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "drivable": {
+       "tp": 0,
+       "n_a": 20,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "lane": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "road_curb": {
+       "tp": 0,
+       "n_a": 40,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "stop_line": {
+       "tp": 0,
+       "n_a": 20,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "traffic_light": {
+       "tp": 45,
+       "n_a": 80,
+       "n_b": 93,
+       "precision": 0.5625,
+       "recall": 0.4838709677419355,
+       "f1": 0.5202312138728324
+      },
+      "traffic_sign": {
+       "tp": 0,
+       "n_a": 80,
+       "n_b": 0,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      }
+     },
+     "overall": {
+      "precision": 0.140625,
+      "recall": 0.4838709677419355,
+      "f1": 0.21791767554479421,
+      "tp": 45,
+      "n_a": 320,
+      "n_b": 93
+     },
+     "lane_dev_px": null,
+     "lane_pairs": 0,
+     "kappa": {
+      "traffic_light.color": {
+       "kappa": 0.0,
+       "n": 45,
+       "agree": 41
+      },
+      "traffic_light.shape": {
+       "kappa": 1.0,
+       "n": 45,
+       "agree": 45
+      }
+     },
+     "id_switch": 1,
+     "worst_frames": [
+      [
+       0,
+       "drivable",
+       0.0,
+       1,
+       0
+      ],
+      [
+       0,
+       "stop_line",
+       0.0,
+       1,
+       0
+      ],
+      [
+       0,
+       "lane",
+       0.0,
+       2,
+       0
+      ],
+      [
+       0,
+       "crosswalk",
+       0.0,
+       2,
+       0
+      ],
+      [
+       0,
+       "road_curb",
+       0.0,
+       2,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "c08": {
+   "scene": "hem_vach_mo",
+   "annotators": [
+    "ann1",
+    "ann2",
+    "ann3"
+   ],
+   "pairs": {
+    "ann1-ann2": {
+     "per_label": {
+      "drivable": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "road_curb": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_sign": {
+       "tp": 12,
+       "n_a": 12,
+       "n_b": 12,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      }
+     },
+     "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 52,
+      "n_a": 52,
+      "n_b": 52
+     },
+     "lane_dev_px": 8.924031513181125e-15,
+     "lane_pairs": 20,
+     "kappa": {
+      "road_curb.curb_type": {
+       "kappa": 1.0,
+       "n": 20,
+       "agree": 20
+      },
+      "traffic_sign.group": {
+       "kappa": 1.0,
+       "n": 12,
+       "agree": 12
+      }
+     },
+     "id_switch": 0,
+     "worst_frames": [
+      [
+       0,
+       "drivable",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "road_curb",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "traffic_sign",
+       1.0,
+       1,
+       1
+      ],
+      [
+       1,
+       "drivable",
+       1.0,
+       1,
+       1
+      ],
+      [
+       1,
+       "road_curb",
+       1.0,
+       1,
+       1
+      ]
+     ]
+    },
+    "ann1-ann3": {
+     "per_label": {
+      "drivable": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "road_curb": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_sign": {
+       "tp": 12,
+       "n_a": 12,
+       "n_b": 12,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      }
+     },
+     "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 52,
+      "n_a": 52,
+      "n_b": 52
+     },
+     "lane_dev_px": 8.924031513181125e-15,
+     "lane_pairs": 20,
+     "kappa": {
+      "road_curb.curb_type": {
+       "kappa": 1.0,
+       "n": 20,
+       "agree": 20
+      },
+      "traffic_sign.group": {
+       "kappa": 1.0,
+       "n": 12,
+       "agree": 12
+      }
+     },
+     "id_switch": 0,
+     "worst_frames": [
+      [
+       0,
+       "drivable",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "road_curb",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "traffic_sign",
+       1.0,
+       1,
+       1
+      ],
+      [
+       1,
+       "drivable",
+       1.0,
+       1,
+       1
+      ],
+      [
+       1,
+       "road_curb",
+       1.0,
+       1,
+       1
+      ]
+     ]
+    },
+    "ann2-ann3": {
+     "per_label": {
+      "drivable": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "road_curb": {
+       "tp": 20,
+       "n_a": 20,
+       "n_b": 20,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "traffic_sign": {
+       "tp": 12,
+       "n_a": 12,
+       "n_b": 12,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      }
+     },
+     "overall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 52,
+      "n_a": 52,
+      "n_b": 52
+     },
+     "lane_dev_px": 8.924031513181125e-15,
+     "lane_pairs": 20,
+     "kappa": {
+      "road_curb.curb_type": {
+       "kappa": 1.0,
+       "n": 20,
+       "agree": 20
+      },
+      "traffic_sign.group": {
+       "kappa": 1.0,
+       "n": 12,
+       "agree": 12
+      }
+     },
+     "id_switch": 0,
+     "worst_frames": [
+      [
+       0,
+       "drivable",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "road_curb",
+       1.0,
+       1,
+       1
+      ],
+      [
+       0,
+       "traffic_sign",
+       1.0,
+       1,
+       1
+      ],
+      [
+       1,
+       "drivable",
+       1.0,
+       1,
+       1
+      ],
+      [
+       1,
+       "road_curb",
+       1.0,
+       1,
+       1
+      ]
+     ]
+    }
+   },
+   "flicker": {
+    "ann1": 0,
+    "ann2": 0,
+    "ann3": 0
+   },
+   "vs_gold": {}
+  }
+ }
+}
