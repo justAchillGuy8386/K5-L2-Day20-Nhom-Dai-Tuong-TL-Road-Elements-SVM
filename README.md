@@ -38,6 +38,8 @@ Tên nhóm trong tên file mặc định là `DaiTuongTL` (đổi bằng biến 
 | 0, 6 | Kiểm dữ liệu (QCD-25, QCD-27, đủ loại cảnh) | `python code/check_data.py` |
 | 1 | Guideline v0 + label CVAT | [guideline/guideline_v0.md](guideline/guideline_v0.md), [guideline/cvat_labels.json](guideline/cvat_labels.json) (dán vào CVAT → Project → Labels → Raw) |
 | 2 | Pre-label YOLO → XML import vào CVAT | `python code/prelabel.py c06` → `cvat_export/prelabel/` |
+| 0–2 | Tạo project + task trên CVAT, nạp frame và pre-label | `CVAT_USER=… CVAT_PASS=… python code/cvat_setup.py --annotators 3` |
+| 3, 6 | Tải nhãn từ CVAT về `cvat_export/` (CVAT for video 1.1) | `CVAT_USER=… CVAT_PASS=… python code/cvat_pull.py` |
 | 2 | Đếm giữ / sửa / xoá / bỏ sót | `python code/prelabel_eval.py <prelabel.xml> <đã_sửa.xml> --first 10` |
 | 3 | Kiểm lỗi track (QCV-22/23/24) | `python code/track_qc.py cvat_export/*.xml` |
 | 4 | Đồng thuận v0 | `python code/iaa.py --version v0` → `iaa_report.md` |
@@ -56,7 +58,7 @@ Tên nhóm trong tên file mặc định là `DaiTuongTL` (đổi bằng biến 
 | Nguồn dữ liệu | [sources.csv](sources.csv) | ✅ |
 | 200 frame + contact sheet | `frames/`, `contact_sheet.jpg` (Drive lớp) | ✅ trên máy / Drive |
 | Guideline v0 / v1 + nhật ký | [guideline/](guideline/), [changelog.md](changelog.md) | v0 ✅ · v1 sau Task 5 |
-| Export CVAT | [cvat_export/](cvat_export/) | pre-label ✅ · người gán sau Task 3 |
+| Export CVAT | [cvat_export/](cvat_export/) | pre-label 10/10 clip ✅ · project CVAT `Day20-DaiTuongTL-Road` (16 task) ✅ · nhãn người gán sau Task 3 |
 | Báo cáo pre-label | [prelabel_report.md](prelabel_report.md) | bản nháp, chờ số giữ / sửa / xoá |
 | Báo cáo đồng thuận | `iaa_report.md` | sau Task 4 |
 | Edge case + form | [edge_cases.csv](edge_cases.csv) | 9 ca đang mở |
