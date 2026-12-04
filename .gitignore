@@ -40,3 +40,6 @@ present.pdf
 # Tên thành viên nhóm (thông tin cá nhân), chỉ dùng khi xuất present.pdf
 slides/team.json
 slides/_present_build.html
+
+# Bảng tổng hợp kiểu Sheet lớp (có tên người đề xuất) -> nộp Drive, không đưa lên repo
+bang_lop_*.xlsx
