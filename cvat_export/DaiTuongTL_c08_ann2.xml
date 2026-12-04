@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 08:37:19.458044+00:00</created>
-      <updated>2026-12-04 10:20:34.351917+00:00</updated>
+      <updated>2026-12-04 12:08:18.372499+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -174,67 +174,67 @@ phu</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 11:20:22.436722+00:00</dumped>
+    <dumped>2026-12-04 12:41:13.986148+00:00</dumped>
   </meta>
   <track id="0" label="road_curb" source="manual">
-    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="129.62,717.61;299.74,609.79;493.82,534.31" z_order="0">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="1.43,699.64;299.74,616.98;493.82,539.11" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="0" outside="0" occluded="0" points="1.43,696.05;299.74,613.14;489.03,540.30" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="0" outside="0" occluded="0" points="1.43,692.45;299.74,609.31;484.24,541.50" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="0" outside="0" occluded="0" points="1.43,688.86;299.74,605.48;479.44,542.70" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="0" outside="0" occluded="0" points="1.43,685.26;299.74,601.64;474.65,543.90" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="1" outside="0" occluded="0" points="1.43,681.67;299.74,597.81;469.86,545.10" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="0" outside="0" occluded="0" points="1.43,674.24;289.68,595.65;461.71,545.58" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="0" outside="0" occluded="0" points="1.43,666.81;279.61,593.50;453.57,546.05" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="0" outside="0" occluded="0" points="1.43,659.39;269.55,591.34;445.42,546.53" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="0" outside="0" occluded="0" points="1.43,651.96;259.49,589.18;437.27,547.01" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="1.43,644.53;249.42,587.03;429.13,547.49" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="0" outside="0" occluded="0" points="1.43,641.42;245.35,588.94;418.82,548.93" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="0" outside="0" occluded="0" points="1.43,638.30;241.28,590.86;408.52,550.37" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="0" outside="0" occluded="0" points="1.43,635.19;237.20,592.78;398.22,551.80" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="14" keyframe="0" outside="0" occluded="0" points="1.43,632.07;233.13,594.69;387.92,553.24" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="1.43,628.96;229.06,596.61;377.61,554.68" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="0" outside="0" occluded="0" points="1.43,626.56;196.71,603.20;366.23,557.08" z_order="0">
+      <attribute name="curb_type">kerb</attribute>
+    </polyline>
+    <polyline frame="17" keyframe="1" outside="0" occluded="0" points="1.43,624.17;164.37,609.79;354.85,559.47" z_order="0">
       <attribute name="curb_type">painted_kerb</attribute>
     </polyline>
-    <polyline frame="1" keyframe="0" outside="0" occluded="0" points="125.55,717.61;299.74,607.63;489.03,535.27" z_order="0">
+    <polyline frame="18" keyframe="0" outside="0" occluded="0" points="1.43,623.57;156.58,609.79;342.27,559.47" z_order="0">
       <attribute name="curb_type">painted_kerb</attribute>
     </polyline>
-    <polyline frame="2" keyframe="0" outside="0" occluded="0" points="121.48,717.61;299.74,605.48;484.24,536.23" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="3" keyframe="0" outside="0" occluded="0" points="117.40,717.61;299.74,603.32;479.44,537.19" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="4" keyframe="0" outside="0" occluded="0" points="113.33,717.61;299.74,601.16;474.65,538.15" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="5" keyframe="1" outside="0" occluded="0" points="109.26,717.61;299.74,599.01;469.86,539.11" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="6" keyframe="0" outside="0" occluded="0" points="99.19,717.61;289.68,603.08;461.71,540.06" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="7" keyframe="0" outside="0" occluded="0" points="89.13,717.61;279.61,607.15;453.57,541.02" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="8" keyframe="0" outside="0" occluded="0" points="79.07,717.61;269.55,611.23;445.42,541.98" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="9" keyframe="0" outside="0" occluded="0" points="69.00,717.61;259.49,615.30;437.27,542.94" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="58.94,717.61;249.42,619.37;429.13,543.90" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="11" keyframe="0" outside="0" occluded="0" points="55.11,717.61;249.42,615.30;419.06,543.90" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="12" keyframe="0" outside="0" occluded="0" points="51.27,717.61;249.42,611.23;409.00,543.90" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="13" keyframe="0" outside="0" occluded="0" points="47.44,717.61;249.42,607.15;398.94,543.90" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="14" keyframe="0" outside="0" occluded="0" points="43.61,717.61;249.42,603.08;388.87,543.90" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="39.77,717.61;249.42,599.01;378.81,543.90" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="16" keyframe="0" outside="0" occluded="0" points="30.19,700.54;224.27,600.50;366.53,545.40" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="17" keyframe="0" outside="0" occluded="0" points="20.60,683.47;199.11,602.00;354.25,546.89" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="18" keyframe="0" outside="0" occluded="0" points="11.02,666.40;173.95,603.50;341.97,548.39" z_order="0">
-      <attribute name="curb_type">painted_kerb</attribute>
-    </polyline>
-    <polyline frame="19" keyframe="1" outside="0" occluded="0" points="1.43,649.32;148.79,605.00;329.69,549.89" z_order="0">
+    <polyline frame="19" keyframe="1" outside="0" occluded="0" points="1.43,622.97;148.79,609.79;329.69,559.47" z_order="0">
       <attribute name="curb_type">painted_kerb</attribute>
     </polyline>
   </track>
@@ -280,45 +280,45 @@ phu</values>
     </box>
   </track>
   <track id="2" label="drivable" source="manual">
-    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="129.62,717.61;299.74,609.79;493.82,534.31;619.61,499.57;699.88,499.57;859.22,524.73;1277.33,559.47;1277.33,717.61" z_order="0">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="1.43,699.64;299.74,616.98;493.82,539.11;619.61,499.57;699.88,499.57;859.22,524.73;1277.33,559.47;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="1" keyframe="0" outside="0" occluded="0" points="125.55,717.61;299.74,607.63;489.03,535.27;615.54,500.53;703.71,500.53;861.13,524.73;1277.33,556.36;1277.33,717.61" z_order="0">
+    <polygon frame="1" keyframe="0" outside="0" occluded="0" points="1.43,696.05;299.74,613.14;489.03,540.30;615.54,500.53;703.71,500.53;861.13,524.73;1277.33,556.36;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="2" keyframe="0" outside="0" occluded="0" points="121.48,717.61;299.74,605.48;484.24,536.23;611.47,501.49;707.55,501.49;863.05,524.73;1277.33,553.24;1277.33,717.61" z_order="0">
+    <polygon frame="2" keyframe="0" outside="0" occluded="0" points="1.43,692.45;299.74,609.31;484.24,541.50;611.47,501.49;707.55,501.49;863.05,524.73;1277.33,553.24;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="3" keyframe="0" outside="0" occluded="0" points="117.40,717.61;299.74,603.32;479.44,537.19;607.39,502.45;711.38,502.45;864.97,524.73;1277.33,550.13;1277.33,717.61" z_order="0">
+    <polygon frame="3" keyframe="0" outside="0" occluded="0" points="1.43,688.86;299.74,605.48;479.44,542.70;607.39,502.45;711.38,502.45;864.97,524.73;1277.33,550.13;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="113.33,717.61;299.74,601.16;474.65,538.15;603.32,503.40;715.21,503.40;866.88,524.73;1277.33,547.01;1277.33,717.61" z_order="0">
+    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="1.43,685.26;299.74,601.64;474.65,543.90;603.32,503.40;715.21,503.40;866.88,524.73;1277.33,547.01;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="109.26,717.61;299.74,599.01;469.86,539.11;599.25,504.36;719.05,504.36;868.80,524.73;1277.33,543.90;1277.33,717.61" z_order="0">
+    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="1.43,681.67;299.74,597.81;469.86,545.10;599.25,504.36;719.05,504.36;868.80,524.73;1277.33,543.90;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="99.19,717.61;289.68,603.08;461.71,540.06;597.33,504.36;719.05,504.36;870.96,524.73;1277.33,542.94;1277.33,717.61" z_order="0">
+    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="1.43,674.24;289.68,595.65;461.71,545.58;597.33,504.36;719.05,504.36;870.96,524.73;1277.33,542.94;1277.33,717.61;1.43,710.30" z_order="0">
     </polygon>
-    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="89.13,717.61;279.61,607.15;453.57,541.02;595.41,504.36;719.05,504.36;873.11,524.73;1277.33,541.98;1277.33,717.61" z_order="0">
+    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="1.43,666.81;279.61,593.50;453.57,546.05;595.41,504.36;719.05,504.36;873.11,524.73;1277.33,541.98;1277.33,717.61;1.43,717.61;1.43,688.38" z_order="0">
     </polygon>
-    <polygon frame="8" keyframe="0" outside="0" occluded="0" points="79.07,717.61;269.55,611.23;445.42,541.98;593.50,504.36;719.05,504.36;875.27,524.73;1277.33,541.02;1277.33,717.61" z_order="0">
+    <polygon frame="8" keyframe="0" outside="0" occluded="0" points="1.43,659.39;269.55,591.34;445.42,546.53;593.50,504.36;719.05,504.36;875.27,524.73;1277.33,541.02;1277.33,717.61;1.43,717.61;1.43,673.76" z_order="0">
     </polygon>
-    <polygon frame="9" keyframe="0" outside="0" occluded="0" points="69.00,717.61;259.49,615.30;437.27,542.94;591.58,504.36;719.05,504.36;877.43,524.73;1277.33,540.06;1277.33,717.61" z_order="0">
+    <polygon frame="9" keyframe="0" outside="0" occluded="0" points="1.43,651.96;259.49,589.18;437.27,547.01;591.58,504.36;719.05,504.36;877.43,524.73;1277.33,540.06;1277.33,717.61;1.43,717.61;1.43,659.15" z_order="0">
     </polygon>
-    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="58.94,717.61;249.42,619.37;429.13,543.90;589.66,504.36;719.05,504.36;879.58,524.73;1277.33,539.11;1277.33,717.61" z_order="0">
+    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="1.43,644.53;249.42,587.03;429.13,547.49;589.66,504.36;719.05,504.36;879.58,524.73;1277.33,539.11;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="55.11,717.61;249.42,615.30;419.06,543.90;587.51,504.36;719.05,504.36;883.66,523.77;1277.33,537.19;1277.33,717.61" z_order="0">
+    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="1.43,641.42;245.35,588.94;418.82,548.93;587.51,504.36;719.05,504.36;883.66,523.77;1277.33,537.19;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="12" keyframe="0" outside="0" occluded="0" points="51.27,717.61;249.42,611.23;409.00,543.90;585.35,504.36;719.05,504.36;887.73,522.81;1277.33,535.27;1277.33,717.61" z_order="0">
+    <polygon frame="12" keyframe="0" outside="0" occluded="0" points="1.43,638.30;241.28,590.86;408.52,550.37;585.35,504.36;719.05,504.36;887.73,522.81;1277.33,535.27;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="13" keyframe="0" outside="0" occluded="0" points="47.44,717.61;249.42,607.15;398.94,543.90;583.19,504.36;719.05,504.36;891.80,521.85;1277.33,533.36;1277.33,717.61" z_order="0">
+    <polygon frame="13" keyframe="0" outside="0" occluded="0" points="1.43,635.19;237.20,592.78;398.22,551.80;583.19,504.36;719.05,504.36;891.80,521.85;1277.33,533.36;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="14" keyframe="0" outside="0" occluded="0" points="43.61,717.61;249.42,603.08;388.87,543.90;581.04,504.36;719.05,504.36;895.88,520.90;1277.33,531.44;1277.33,717.61" z_order="0">
+    <polygon frame="14" keyframe="0" outside="0" occluded="0" points="1.43,632.07;233.13,594.69;387.92,553.24;581.04,504.36;719.05,504.36;895.88,520.90;1277.33,531.44;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="15" keyframe="1" outside="0" occluded="0" points="39.77,717.61;249.42,599.01;378.81,543.90;578.88,504.36;719.05,504.36;899.95,519.94;1277.33,529.52;1277.33,717.61" z_order="0">
+    <polygon frame="15" keyframe="1" outside="0" occluded="0" points="1.43,628.96;229.06,596.61;377.61,554.68;578.88,504.36;719.05,504.36;899.95,519.94;1277.33,529.52;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="16" keyframe="0" outside="0" occluded="0" points="30.19,700.54;224.27,600.50;269.49,586.73;366.53,545.40;574.09,504.36;714.26,504.36;924.81,519.94;1277.33,528.32;1277.33,717.61;30.19,717.61" z_order="0">
+    <polygon frame="16" keyframe="0" outside="0" occluded="0" points="1.43,627.46;208.99,599.91;365.63,555.88;574.09,504.36;714.26,504.36;924.81,519.94;1277.33,528.32;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="17" keyframe="0" outside="0" occluded="0" points="20.60,683.47;199.11,602.00;289.56,574.45;354.25,546.89;569.30,504.36;709.46,504.36;949.67,519.94;1277.33,527.13;1277.33,717.61;20.60,717.61" z_order="0">
+    <polygon frame="17" keyframe="0" outside="0" occluded="0" points="1.43,625.96;188.92,603.20;353.65,557.08;569.30,504.36;709.46,504.36;949.67,519.94;1277.33,527.13;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="18" keyframe="0" outside="0" occluded="0" points="11.02,666.40;173.95,603.50;309.63,562.17;341.97,548.39;564.50,504.36;704.67,504.36;974.53,519.94;1277.33,525.93;1277.33,717.61;11.02,717.61" z_order="0">
+    <polygon frame="18" keyframe="0" outside="0" occluded="0" points="1.43,624.46;168.86,606.49;341.67,558.27;564.50,504.36;704.67,504.36;974.53,519.94;1277.33,525.93;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
-    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="1.43,649.32;148.79,605.00;329.69,549.89;559.71,504.36;699.88,504.36;999.39,519.94;1277.33,524.73;1277.33,717.61;1.43,717.61" z_order="0">
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="1.43,622.97;148.79,609.79;329.69,559.47;559.71,504.36;699.88,504.36;999.39,519.94;1277.33,524.73;1277.33,717.61;1.43,717.61" z_order="0">
     </polygon>
   </track>
 </annotations>
