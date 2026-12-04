@@ -58,7 +58,7 @@ Tên nhóm trong tên file mặc định là `DaiTuongTL` (đổi bằng biến 
 |---|---|---|
 | Nguồn dữ liệu | [sources.csv](sources.csv) | ✅ |
 | 200 frame + contact sheet | `frames/`, `contact_sheet.jpg` (Drive lớp) | ✅ trên máy / Drive |
-| Guideline v0 / v1 + nhật ký | [guideline/](guideline/), [changelog.md](changelog.md) | v0 ✅ · v1 ✅ (4 form chờ coach duyệt) |
+| Guideline v0 / v1 + nhật ký | [guideline/](guideline/), [changelog.md](changelog.md) | v0 ✅ · v1 ✅ (4/4 form Approve) |
 | Export CVAT | [cvat_export/](cvat_export/) | pre-label 10/10 clip ✅ · project CVAT `Day20-DaiTuongTL-Road` (16 task) ✅ · nhãn Round 1 ✅ |
 | Báo cáo pre-label | [prelabel_report.md](prelabel_report.md) | ✅ |
 | Báo cáo đồng thuận | [iaa_report.md](iaa_report.md) | v0 ✅ · v1 sau Task 6 |

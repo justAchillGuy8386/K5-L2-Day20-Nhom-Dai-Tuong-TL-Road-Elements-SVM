@@ -1,6 +1,6 @@
 # Guideline v1 · Nhóm Đại Tướng TL · Road elements (Road v2.0)
 
-> v1 = v0 cộng 4 thay đổi, mỗi thay đổi ghi mã form ở dạng **[CR-xx]**. Nhật ký: [../changelog.md](../changelog.md). Trạng thái từng form xem cột `status` trong changelog; form nào bị coach Reject thì giữ quy tắc v0 ở chỗ đó.
+> v1 = v0 cộng 4 thay đổi, mỗi thay đổi ghi mã form ở dạng **[CR-xx]**. Nhật ký: [../changelog.md](../changelog.md). Cả 4 form CR-DaiTuongTL-01…04 đã được coach **Approve** ngày 2026-12-04.
 
 Dữ liệu: 10 clip × 20 frame (5 fps, 1280 px) · Overlap: **c03** (giao lộ có đèn) và **c08** (dưới cầu cạn, không vạch, xe máy che) · Ngày 2026-12-04 (v1) · Người giữ: Guideline owner
 
