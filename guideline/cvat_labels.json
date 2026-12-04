@@ -1,0 +1,77 @@
+[
+  {
+    "name": "lane",
+    "color": "#ffd400",
+    "type": "polyline",
+    "attributes": [
+      {"name": "line_type", "mutable": true, "input_type": "select", "default_value": "dashed",
+       "values": ["dashed", "solid", "double_solid", "solid_dashed", "unknown"]},
+      {"name": "color", "mutable": true, "input_type": "select", "default_value": "white",
+       "values": ["white", "yellow"]}
+    ]
+  },
+  {
+    "name": "road_curb",
+    "color": "#ff9500",
+    "type": "polyline",
+    "attributes": [
+      {"name": "curb_type", "mutable": true, "input_type": "select", "default_value": "kerb",
+       "values": ["kerb", "painted_kerb", "median_barrier", "unknown"]}
+    ]
+  },
+  {
+    "name": "drivable",
+    "color": "#2ecc71",
+    "type": "polygon",
+    "attributes": []
+  },
+  {
+    "name": "crosswalk",
+    "color": "#bf5af2",
+    "type": "polygon",
+    "attributes": []
+  },
+  {
+    "name": "stop_line",
+    "color": "#ffffff",
+    "type": "polyline",
+    "attributes": []
+  },
+  {
+    "name": "road_arrow",
+    "color": "#64d2ff",
+    "type": "polygon",
+    "attributes": [
+      {"name": "direction", "mutable": false, "input_type": "select", "default_value": "straight",
+       "values": ["straight", "left", "right", "straight_left", "straight_right", "u_turn", "unknown"]}
+    ]
+  },
+  {
+    "name": "road_text",
+    "color": "#ac8e68",
+    "type": "rectangle",
+    "attributes": [
+      {"name": "content", "mutable": false, "input_type": "text", "default_value": "?", "values": ["?"]}
+    ]
+  },
+  {
+    "name": "traffic_light",
+    "color": "#ff3b30",
+    "type": "rectangle",
+    "attributes": [
+      {"name": "color", "mutable": true, "input_type": "select", "default_value": "unknown",
+       "values": ["unknown", "red", "yellow", "green", "off"]},
+      {"name": "shape", "mutable": true, "input_type": "select", "default_value": "circle",
+       "values": ["circle", "arrow"]}
+    ]
+  },
+  {
+    "name": "traffic_sign",
+    "color": "#0a84ff",
+    "type": "rectangle",
+    "attributes": [
+      {"name": "group", "mutable": false, "input_type": "select", "default_value": "unknown",
+       "values": ["unknown", "cam", "nguy_hiem", "hieu_lenh", "chi_dan", "phu"]}
+    ]
+  }
+]

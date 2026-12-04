@@ -1,0 +1,6 @@
+numpy>=2.0
+pillow>=10
+imageio-ffmpeg>=0.5      # ffmpeg đóng gói sẵn, dùng khi máy chưa cài ffmpeg
+yt-dlp                   # đọc giấy phép / tải video Creative Commons
+ultralytics>=8.3         # pre-label YOLO (Task 2)
+opencv-python>=4.10      # bản hỗ trợ numpy 2

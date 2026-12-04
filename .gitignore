@@ -1,0 +1,33 @@
+# Dữ liệu ảnh / video KHÔNG đưa lên GitHub public:
+# lab yêu cầu dữ liệu chỉ lưu trong Drive của lớp (biển số, mặt người, giấy phép video).
+pov/
+raw/
+frames/
+contact_sheets/
+contact_sheet.jpg
+prelabel_vis/
+*.mp4
+*.webm
+*.mkv
+*.jpg
+*.jpeg
+*.png
+!docs/img/*_blurred.jpg
+
+# Model weights / cache
+*.pt
+runs/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/
+
+# Tài liệu nội bộ của coach, không công khai
+Lab_Day_20.html
+.models/

@@ -1,0 +1,10 @@
+case_id,clip,frames,description,ann1,ann2,ann3,type,status,cr_id
+EC01,c03,f01-f20,"Bảng đếm ngược đỏ gắn giữa các đèn trên giá: gán thành traffic_light, gộp vào box đèn, hay không gán?",,,,B?,mở,
+EC02,c05,f01-f10,"Giá long môn có tấm biển chỉ dẫn lớn: nếu một tấm gồm nhiều ô hướng đi thì một box hay nhiều box?",,,,B?,mở,
+EC03,c08,f01-f20,"Dưới cầu cạn: bóng tối và xe máy che mép đường, không thấy ranh giới drivable bên trái",,,,C?,mở,
+EC04,c01,f01-f20,"Vạch làn mờ, chỉ còn vết: còn thấy bao nhiêu thì vẫn gán lane?",,,,B?,mở,
+EC05,c03,f01-f20,"Đèn trên cột bên phải và đèn trên giá ngang: đèn nào quay về hướng xe đang chạy?",,,,B?,mở,
+EC06,c03,f10-f20,"Vạch dừng dính liền vạch qua đường: tách stop_line thành track riêng hay chỉ gán crosswalk?",,,,B?,mở,
+EC07,c06,f01-f02,"Pre-label bỏ sót: biển xanh (cấm rẽ trái / chỉ hướng) không được YOLO-COCO phát hiện, phải vẽ tay",,,,model,mở,
+EC08,c03,f17,"Pre-label sai: box traffic_light ôm biển tròn bên trái; bảng đếm ngược bị nhận là đèn (xem EC01)",,,,model,mở,
+EC09,c06,f01-f20,"Pre-label bỏ sót: đèn đỏ chỉ được phát hiện ở ~1/2 số frame, đèn mũi tên xanh chỉ ở f18-f19; 12/22 box màu unknown do video chỉnh màu đậm",,,,model,mở,
