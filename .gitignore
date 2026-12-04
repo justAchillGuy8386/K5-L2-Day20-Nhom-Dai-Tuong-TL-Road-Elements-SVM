@@ -36,3 +36,7 @@ Lab_Day_20.html
 
 # Slide có ảnh cắt từ video (đã làm mờ) -> chỉ nộp lên Drive lớp, không đưa lên repo public
 present.pdf
+
+# Tên thành viên nhóm (thông tin cá nhân), chỉ dùng khi xuất present.pdf
+slides/team.json
+slides/_present_build.html

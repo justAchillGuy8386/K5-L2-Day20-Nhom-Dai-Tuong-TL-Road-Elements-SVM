@@ -2,12 +2,14 @@
 
     guideline/guideline_v0.md                 -> guideline_v0.pdf (A4)
     guideline/guideline_v1.md + changelog.md  -> guideline_v1.pdf (A4, nhật ký thay đổi ở cuối)
-    slides/present.html                       -> present.pdf (5 slide 16:9)
+    slides/present.html                       -> present.pdf (5 slide 16:9; tên thành viên lấy từ slides/team.json)
 
 Chạy:  python code/export_pdf.py              # cả 3 file
        python code/export_pdf.py present      # chỉ slide
 """
+import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -67,13 +69,30 @@ def md_doc(md_files, title, pdf_name):
         os.unlink(fh.name)
 
 
+def present():
+    """Tên thành viên để trong slides/team.json (không đưa lên git), ghép vào {{...}} lúc xuất."""
+    src = ROOT / "slides" / "present.html"
+    html = src.read_text(encoding="utf-8")
+    team_file = ROOT / "slides" / "team.json"
+    team = json.loads(team_file.read_text(encoding="utf-8")) if team_file.exists() else {}
+    for k, v in team.items():
+        html = html.replace("{{" + k + "}}", v)
+    html = re.sub(r"\{\{\w+\}\}", "‹tên›", html)
+    tmp = src.with_name("_present_build.html")
+    tmp.write_text(html, encoding="utf-8")
+    try:
+        html_to_pdf(tmp, ROOT / "present.pdf")
+    finally:
+        tmp.unlink()
+
+
 def main(which):
     if not which or "v0" in which:
         md_doc([ROOT / "guideline" / "guideline_v0.md"], "Guideline v0", "guideline_v0.pdf")
     if not which or "v1" in which:
         md_doc([ROOT / "guideline" / "guideline_v1.md", ROOT / "changelog.md"], "Guideline v1", "guideline_v1.pdf")
     if not which or "present" in which:
-        html_to_pdf(ROOT / "slides" / "present.html", ROOT / "present.pdf")
+        present()
 
 
 if __name__ == "__main__":

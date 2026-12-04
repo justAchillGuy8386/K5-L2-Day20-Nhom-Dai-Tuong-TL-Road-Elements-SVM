@@ -96,7 +96,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 <!-- 2 · Quy trình và phân vai -->
 <section class="slide">
   <div class="kicker">2 · Quy trình và phân vai</div>
-  <h1>Hai vòng gán, đổi vai giữa hai vòng, mọi thay đổi quy tắc đi qua form</h1>
+  <h1>5 thành viên, 4 vai, hai vòng gán; mọi thay đổi quy tắc đi qua form</h1>
   <div class="flow">
     <div><b>Thu thập</b>10 × 20 frame<br>sources.csv</div>
     <div><b>Pre-label</b>YOLO11n<br>thử trên c06</div>
@@ -110,11 +110,11 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   <div class="cols" style="margin-top:18px">
     <div class="col">
       <table>
-        <tr><th>Vai</th><th>Round 1</th><th>Round 2</th><th>Việc chính</th></tr>
-        <tr><td>Data lead</td><td class="fill">‹tên›</td><td class="fill">‹tên›</td><td>sources.csv, cắt frame, tạo task CVAT, kiểm QCD</td></tr>
-        <tr><td>Người gán (ann1–3)</td><td class="fill">‹tên› · ‹tên› · ‹tên›</td><td class="fill">‹tên› · ‹tên› · ‹tên›</td><td>gán overlap c03, c08 và 8 clip riêng</td></tr>
-        <tr><td>Reviewer</td><td class="fill">‹tên›</td><td class="fill">‹tên›</td><td>chốt team-gold, chấm Phiếu QC 2</td></tr>
-        <tr><td>Guideline owner</td><td class="fill">‹tên›</td><td class="fill">‹tên›</td><td>guideline v0 → v1, gửi form, changelog</td></tr>
+        <tr><th>Vai</th><th>Thành viên</th><th>Việc chính</th></tr>
+        <tr><td>Người gán nhãn (ann1–3)</td><td>{{annotators}}</td><td>gán overlap c03, c08 và 8 clip riêng; sửa pre-label; Round 2 sửa theo v1</td></tr>
+        <tr><td>Reviewer</td><td>{{reviewer}}</td><td>chốt team-gold c03, c08; chấm Phiếu QC 2 (64 nhãn); yêu cầu Rework 4 track</td></tr>
+        <tr><td>Guideline owner</td><td>{{guideline_owner}}</td><td>guideline v0 → v1, 4 form CR-01…04, changelog</td></tr>
+        <tr><td>Data lead (người gán kiêm)</td><td>{{data_lead}}</td><td>sources.csv, cắt frame, tạo 16 task CVAT, kiểm QCD-25…27</td></tr>
       </table>
     </div>
     <div class="col" style="flex:0 0 400px">
