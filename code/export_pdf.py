@@ -56,11 +56,24 @@ def html_to_pdf(html_path: Path, pdf_path: Path):
     print(pdf_path.relative_to(ROOT))
 
 
-def md_doc(md_files, title, pdf_name):
+# v0 phải vừa 1 trang A4 (tiêu chí chấm): chữ nhỏ hơn, lề hẹp hơn, mục 4 và 5 chia 2 cột; nội dung giữ nguyên
+ONE_PAGE_CSS = """
+@page { size: A4; margin: 8mm 10mm; }
+body { font-size: 8.9pt; line-height: 1.3; }
+h1 { font-size: 13pt; margin-bottom: 2px; }
+h2 { font-size: 10pt; margin: 6px 0 2px; }
+table { font-size: 8.3pt; margin: 2px 0; }
+th, td { padding: 1px 4px; }
+code { font-size: 8.2pt; }
+p, li { margin: 1px 0; }
+"""
+
+
+def md_doc(md_files, title, pdf_name, extra_css=""):
     body = "\n\n".join(markdown.markdown(Path(f).read_text(encoding="utf-8"), extensions=["tables"])
                        for f in md_files)
     html = f"<!DOCTYPE html><html lang='vi'><head><meta charset='utf-8'><title>{title}</title>" \
-           f"<style>{DOC_CSS}</style></head><body>{body}</body></html>"
+           f"<style>{DOC_CSS}{extra_css}</style></head><body>{body}</body></html>"
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as fh:
         fh.write(html)
     try:
@@ -90,7 +103,7 @@ def present():
 
 def main(which):
     if not which or "v0" in which:
-        md_doc([ROOT / "guideline" / "guideline_v0.md"], "Guideline v0", "guideline_v0.pdf")
+        md_doc([ROOT / "guideline" / "guideline_v0.md"], "Guideline v0", "guideline_v0.pdf", ONE_PAGE_CSS)
     if not which or "v1" in which:
         md_doc([ROOT / "guideline" / "guideline_v1.md", ROOT / "changelog.md"], "Guideline v1", "guideline_v1.pdf")
     if not which or "present" in which:
