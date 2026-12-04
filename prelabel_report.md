@@ -22,13 +22,24 @@ Code: `code/prelabel.py` (chạy model, xuất CVAT for video 1.1), `code/prelab
 
 Model **không trả về biển báo nào** trên cả 10 clip: biển Việt Nam không có biển STOP kiểu COCO.
 
-## Đánh giá trên c06 (10 track đầu, sau khi người sửa trong CVAT)
+## Đánh giá trên c06 (sau khi người sửa trong CVAT)
 
-> Điền sau khi chạy: `python code/prelabel_eval.py cvat_export/prelabel/DaiTuongTL_c06_prelabel.xml cvat_export/DaiTuongTL_c06_<người>.xml --first 10`
+Lệnh: `python code/prelabel_eval.py cvat_export/prelabel/DaiTuongTL_c06_prelabel.xml cvat_export/DaiTuongTL_c06_ann.xml --first 10` (c06 chỉ có 7 track pre-label nên xét cả 7).
 
-| Giữ | Sửa | Xoá | Bỏ sót | ID switch trước khi sửa |
+| Giữ | Sửa | Xoá | Bỏ sót (người vẽ thêm) | ID switch trước khi sửa |
 |---|---|---|---|---|
-| … | … | … | … | … |
+| 1/7 (14%) | 4/7 (57%) | 2/7 (29%) | 3 track: 2 `traffic_sign`, 1 `drivable` | 1 |
+
+| Track pre-label | Kết quả | Chi tiết |
+|---|---|---|
+| 0 (đèn chính, 15 frame) | sửa | nối thành track 20 frame (f01–f20), sửa box, sửa màu: 10 frame `unknown` → `red` |
+| 1 (f06, 1 frame) | xoá | box thừa |
+| 2 (f12, 1 frame) | sửa | gộp vào track bảng đếm ngược (track 4 bản sửa) |
+| 3 (f13, 1 frame) | giữ | box ở mép phải; cần kiểm lại (QCV-24: track chỉ 1 frame) |
+| 4, 5 (f15, f18–f19) | sửa | 2 mảnh của **cùng đèn mũi tên xanh** → gộp 1 track f01–f20, `shape=arrow` → đây là 1 ID switch của model |
+| 6 (f19, 1 frame) | xoá | box thừa |
+
+Nhận xét: model chỉ bắt được khoảng 1/2 số frame của cùng một đèn nên **vỡ track**, phần lớn công sửa là nối track và điền màu. Tỉ lệ sửa 57% cho thấy người gán đã xem từng track, không giữ nguyên pre-label.
 
 ## 3 chỗ model bỏ sót / sai trên cảnh Việt Nam (đã đưa vào edge-case log)
 
