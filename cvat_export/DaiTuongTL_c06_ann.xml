@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 08:37:03.778955+00:00</created>
-      <updated>2026-12-04 09:01:52.321658+00:00</updated>
+      <updated>2026-12-04 12:54:27.764021+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -174,7 +174,7 @@ phu</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 09:02:10.789357+00:00</dumped>
+    <dumped>2026-12-04 13:02:00.584915+00:00</dumped>
   </meta>
   <track id="0" label="traffic_light" source="file">
     <box frame="12" keyframe="1" outside="0" occluded="0" xtl="1230.99" ytl="390.95" xbr="1268.09" ybr="457.75" z_order="0">
@@ -199,70 +199,70 @@ phu</values>
   </track>
   <track id="2" label="traffic_sign" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="346.02" ytl="436.46" xbr="426.56" ybr="464.16" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="1" keyframe="0" outside="0" occluded="0" xtl="343.56" ytl="435.99" xbr="424.10" ybr="463.70" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="2" keyframe="0" outside="0" occluded="0" xtl="341.11" ytl="435.53" xbr="421.65" ybr="463.23" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="3" keyframe="1" outside="0" occluded="0" xtl="338.65" ytl="435.06" xbr="419.19" ybr="462.76" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="4" keyframe="1" outside="0" occluded="0" xtl="336.25" ytl="434.62" xbr="416.79" ybr="462.33" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="5" keyframe="1" outside="0" occluded="0" xtl="332.96" ytl="434.39" xbr="413.50" ybr="462.09" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="6" keyframe="1" outside="0" occluded="0" xtl="331.75" ytl="433.08" xbr="412.29" ybr="460.78" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="7" keyframe="1" outside="0" occluded="0" xtl="332.40" ytl="430.88" xbr="412.94" ybr="458.58" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="8" keyframe="1" outside="0" occluded="0" xtl="331.26" ytl="428.98" xbr="413.00" ybr="457.90" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="9" keyframe="0" outside="0" occluded="0" xtl="332.79" ytl="428.41" xbr="413.93" ybr="456.72" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="10" keyframe="1" outside="0" occluded="0" xtl="334.33" ytl="427.84" xbr="414.87" ybr="455.55" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="11" keyframe="0" outside="0" occluded="0" xtl="335.51" ytl="425.62" xbr="419.03" ybr="456.27" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="12" keyframe="1" outside="0" occluded="0" xtl="336.70" ytl="423.40" xbr="423.20" ybr="457.00" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="13" keyframe="1" outside="0" occluded="0" xtl="339.70" ytl="424.90" xbr="425.90" ybr="454.30" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="14" keyframe="1" outside="0" occluded="0" xtl="342.07" ytl="423.70" xbr="428.30" ybr="454.30" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="15" keyframe="0" outside="0" occluded="0" xtl="345.51" ytl="423.40" xbr="431.74" ybr="454.00" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="16" keyframe="0" outside="0" occluded="0" xtl="348.96" ytl="423.11" xbr="435.19" ybr="453.71" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="17" keyframe="0" outside="0" occluded="0" xtl="352.40" ytl="422.81" xbr="438.63" ybr="453.41" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="18" keyframe="0" outside="0" occluded="0" xtl="355.84" ytl="422.52" xbr="442.07" ybr="453.12" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
     <box frame="19" keyframe="1" outside="0" occluded="0" xtl="359.29" ytl="422.22" xbr="445.51" ybr="452.82" z_order="0">
-      <attribute name="group">unknown</attribute>
+      <attribute name="group">hieu_lenh</attribute>
     </box>
   </track>
   <track id="3" label="traffic_light" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="792.73" ytl="345.20" xbr="818.82" ybr="413.87" z_order="0">
       <attribute name="shape">circle</attribute>
-      <attribute name="color">off</attribute>
+      <attribute name="color">red</attribute>
     </box>
     <box frame="1" keyframe="1" outside="0" occluded="0" xtl="797.60" ytl="341.21" xbr="823.70" ybr="409.88" z_order="0">
       <attribute name="color">red</attribute>
@@ -297,11 +297,11 @@ phu</values>
       <attribute name="color">red</attribute>
     </box>
     <box frame="9" keyframe="1" outside="0" occluded="0" xtl="877.90" ytl="257.70" xbr="912.70" ybr="358.03" rotation="356.16" z_order="0">
-      <attribute name="color">off</attribute>
+      <attribute name="color">red</attribute>
       <attribute name="shape">circle</attribute>
     </box>
     <box frame="10" keyframe="1" outside="0" occluded="0" xtl="893.20" ytl="244.59" xbr="932.99" ybr="348.87" rotation="355.68" z_order="0">
-      <attribute name="color">off</attribute>
+      <attribute name="color">red</attribute>
       <attribute name="shape">circle</attribute>
     </box>
     <box frame="11" keyframe="1" outside="0" occluded="0" xtl="910.69" ytl="229.65" xbr="952.01" ybr="337.89" rotation="355.20" z_order="0">
@@ -344,11 +344,11 @@ phu</values>
   <track id="4" label="traffic_light" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="795.50" ytl="423.49" xbr="824.66" ybr="450.62" z_order="0">
       <attribute name="shape">arrow</attribute>
-      <attribute name="color">unknown</attribute>
+      <attribute name="color">green</attribute>
     </box>
     <box frame="1" keyframe="1" outside="0" occluded="0" xtl="801.06" ytl="423.09" xbr="830.22" ybr="450.22" z_order="0">
       <attribute name="shape">arrow</attribute>
-      <attribute name="color">unknown</attribute>
+      <attribute name="color">green</attribute>
     </box>
     <box frame="2" keyframe="1" outside="0" occluded="0" xtl="812.64" ytl="416.92" xbr="842.73" ybr="445.35" rotation="359.55" z_order="0">
       <attribute name="color">green</attribute>
@@ -379,15 +379,15 @@ phu</values>
       <attribute name="shape">arrow</attribute>
     </box>
     <box frame="9" keyframe="1" outside="0" occluded="0" xtl="887.87" ytl="376.09" xbr="924.46" ybr="413.68" rotation="356.40" z_order="0">
-      <attribute name="color">off</attribute>
+      <attribute name="color">green</attribute>
       <attribute name="shape">arrow</attribute>
     </box>
     <box frame="10" keyframe="1" outside="0" occluded="0" xtl="905.24" ytl="367.54" xbr="942.76" ybr="406.44" rotation="355.95" z_order="0">
-      <attribute name="color">off</attribute>
+      <attribute name="color">green</attribute>
       <attribute name="shape">arrow</attribute>
     </box>
     <box frame="11" keyframe="1" outside="0" occluded="0" xtl="922.75" ytl="359.06" xbr="961.20" ybr="399.26" rotation="355.50" z_order="0">
-      <attribute name="color">off</attribute>
+      <attribute name="color">green</attribute>
       <attribute name="shape">arrow</attribute>
     </box>
     <box frame="12" keyframe="1" outside="0" occluded="0" xtl="943.66" ytl="351.65" xbr="982.12" ybr="391.86" rotation="355.50" z_order="0">
@@ -419,7 +419,7 @@ phu</values>
       <attribute name="shape">arrow</attribute>
     </box>
     <box frame="19" keyframe="1" outside="0" occluded="0" xtl="1190.76" ytl="241.55" xbr="1268.50" ybr="312.51" rotation="355.50" z_order="0">
-      <attribute name="color">off</attribute>
+      <attribute name="color">green</attribute>
       <attribute name="shape">arrow</attribute>
     </box>
   </track>

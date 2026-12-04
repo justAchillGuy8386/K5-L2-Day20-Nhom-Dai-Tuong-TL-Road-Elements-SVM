@@ -15,7 +15,7 @@ S013,DaiTuongTL_c02_ann.xml,c02,f10,6,drivable,,0,,,ok,
 S014,DaiTuongTL_c02_ann.xml,c02,f12,0,lane,line_type=solid;color=yellow,0,,,ok,
 S015,DaiTuongTL_c02_ann.xml,c02,f12,2,crosswalk,,0,QCV-23 f12; QCV-23 f13; QCV-23 f14; QCV-23 f15; QCV-23 f16,,ok,"ok: QCV-23 do xe tiến gần nên vạch dịch nhanh, không phải giật hình"
 S016,DaiTuongTL_c02_ann.xml,c02,f15,6,drivable,,0,,,ok,
-S017,DaiTuongTL_c04_ann.xml,c04,f03,2,crosswalk,,0,QCV-23 f08; QCV-23 f09; QCV-23 f10,QCV-24,chinh,"crosswalk bị xe con và xe máy che > 1/3 nhưng occluded=0; polygon chỉ ôm phần giữa, chưa vẽ xuyên phần bị xe che bên trái (quy tắc 2)"
+S017,DaiTuongTL_c04_ann.xml,c04,f03,2,crosswalk,,0,QCV-23 f08; QCV-23 f09; QCV-23 f10,,ok,"Vòng 1: chinh [QCV-24] crosswalk bị xe con và xe máy che > 1/3 nhưng occluded=0; polygon chỉ ôm phần giữa, chưa vẽ xuyên phần bị xe che bên trái (quy tắc 2) | Rework: bật occluded f01-f09, polygon kéo hết dải sọc; kiểm lại ok"
 S018,DaiTuongTL_c04_ann.xml,c04,f03,5,road_curb,curb_type=kerb,0,QCV-23 f14; QCV-23 f15; QCV-23 f16; QCV-23 f17; QCV-23 f18; QCV-23 f19,,ok,"ok: QCV-23 do xe tiến gần nên vạch dịch nhanh, không phải giật hình"
 S019,DaiTuongTL_c04_ann.xml,c04,f06,5,road_curb,curb_type=kerb,0,QCV-23 f14; QCV-23 f15; QCV-23 f16; QCV-23 f17; QCV-23 f18; QCV-23 f19,,ok,"ok: QCV-23 do xe tiến gần nên vạch dịch nhanh, không phải giật hình"
 S020,DaiTuongTL_c04_ann.xml,c04,f09,5,road_curb,curb_type=kerb,0,QCV-23 f14; QCV-23 f15; QCV-23 f16; QCV-23 f17; QCV-23 f18; QCV-23 f19,,ok,"ok: QCV-23 do xe tiến gần nên vạch dịch nhanh, không phải giật hình"
@@ -31,14 +31,14 @@ S029,DaiTuongTL_c05_ann.xml,c05,f11,7,road_curb,curb_type=median_barrier,0,,,ok,
 S030,DaiTuongTL_c05_ann.xml,c05,f12,4,lane,line_type=solid;color=white,0,,,ok,
 S031,DaiTuongTL_c05_ann.xml,c05,f14,0,traffic_sign,group=chi_dan,0,,,ok,
 S032,DaiTuongTL_c05_ann.xml,c05,f14,6,lane,line_type=solid;color=white,0,,,ok,
-S033,DaiTuongTL_c06_ann.xml,c06,f03,3,traffic_light,color=red;shape=circle,0,QCV-22 f01,,ok,frame mẫu đúng (red); track có QCV-22 ở f01 (off) - theo CR-01 f01 nên là red
+S033,DaiTuongTL_c06_ann.xml,c06,f03,3,traffic_light,color=red;shape=circle,0,QCV-22 f01,,ok,"frame mẫu đúng (red); Rework: f01, f10-f11 của track đổi off -> red theo CR-01, QCV-22 hết"
 S034,DaiTuongTL_c06_ann.xml,c06,f04,6,road_curb,curb_type=kerb,0,,,ok,
-S035,DaiTuongTL_c06_ann.xml,c06,f05,3,traffic_light,color=red;shape=circle,0,QCV-22 f01,,ok,frame mẫu đúng (red); xem ghi chú S033
+S035,DaiTuongTL_c06_ann.xml,c06,f05,3,traffic_light,color=red;shape=circle,0,QCV-22 f01,,ok,"frame mẫu đúng (red); Rework: f01, f10-f11 của track đổi off -> red theo CR-01, QCV-22 hết"
 S036,DaiTuongTL_c06_ann.xml,c06,f07,4,traffic_light,color=green;shape=arrow,0,,,ok,
 S037,DaiTuongTL_c06_ann.xml,c06,f10,6,road_curb,curb_type=kerb,0,,,ok,
-S038,DaiTuongTL_c06_ann.xml,c06,f13,2,traffic_sign,group=unknown,0,,QC1 thuộc tính sai (map mã QC1 theo phiếu Day 11),chinh,"biển xanh làn đường dành cho từng loại xe, nhận rõ là hieu_lenh nhưng group=unknown; c07 cùng loại biển đã gán hieu_lenh"
-S039,DaiTuongTL_c06_ann.xml,c06,f15,3,traffic_light,color=red;shape=circle,0,QCV-22 f01,,ok,frame mẫu đúng (red); xem ghi chú S033
-S040,DaiTuongTL_c06_ann.xml,c06,f20,4,traffic_light,color=off;shape=arrow,0,,QCV-22,chinh,mũi tên tối 1 frame cuối clip (f20) gán off; theo CR-01 (v1) phải lấy màu frame sáng gần nhất = green
+S038,DaiTuongTL_c06_ann.xml,c06,f13,2,traffic_sign,group=unknown,0,,,ok,"Vòng 1: chinh [QC1 thuộc tính sai (map mã QC1 theo phiếu Day 11)] biển xanh làn đường dành cho từng loại xe, nhận rõ là hieu_lenh nhưng group=unknown; c07 cùng loại biển đã gán hieu_lenh | Rework: group=hieu_lenh cả track; kiểm lại ok"
+S039,DaiTuongTL_c06_ann.xml,c06,f15,3,traffic_light,color=red;shape=circle,0,QCV-22 f01,,ok,"frame mẫu đúng (red); Rework: f01, f10-f11 của track đổi off -> red theo CR-01, QCV-22 hết"
+S040,DaiTuongTL_c06_ann.xml,c06,f20,4,traffic_light,color=off;shape=arrow,0,,,ok,Vòng 1: chinh [QCV-22] mũi tên tối 1 frame cuối clip (f20) gán off; theo CR-01 (v1) phải lấy màu frame sáng gần nhất = green | Rework: f20 và f10-f12 đổi off -> green (CR-01); kiểm lại ok
 S041,DaiTuongTL_c07_ann.xml,c07,f01,7,traffic_sign,group=hieu_lenh,0,,,ok,
 S042,DaiTuongTL_c07_ann.xml,c07,f05,7,traffic_sign,group=hieu_lenh,0,,,ok,
 S043,DaiTuongTL_c07_ann.xml,c07,f07,3,traffic_sign,group=hieu_lenh,0,,,ok,
@@ -51,9 +51,9 @@ S049,DaiTuongTL_c09_ann.xml,c09,f04,1,traffic_light,color=red;shape=circle,0,,,o
 S050,DaiTuongTL_c09_ann.xml,c09,f05,17,drivable,,0,,,ok,
 S051,DaiTuongTL_c09_ann.xml,c09,f09,15,lane,line_type=dashed;color=white,0,,,ok,
 S052,DaiTuongTL_c09_ann.xml,c09,f11,1,traffic_light,color=red;shape=circle,0,,,ok,
-S053,DaiTuongTL_c09_ann.xml,c09,f12,3,traffic_light,color=green;shape=circle,0,,QC1 thuộc tính sai (map mã QC1 theo phiếu Day 11),chinh,đèn sáng là mũi tên xanh rẽ phải nhưng shape=circle (track 3 c09)
+S053,DaiTuongTL_c09_ann.xml,c09,f12,3,traffic_light,color=green;shape=circle,0,,,ok,Vòng 1: chinh [QC1 thuộc tính sai (map mã QC1 theo phiếu Day 11)] đèn sáng là mũi tên xanh rẽ phải nhưng shape=circle (track 3 c09) | Rework: shape=arrow cả track; kiểm lại ok
 S054,DaiTuongTL_c09_ann.xml,c09,f17,0,traffic_light,color=green;shape=circle,0,,,ok,
-S055,DaiTuongTL_c09_ann.xml,c09,f19,3,traffic_light,color=green;shape=circle,0,,QC1 thuộc tính sai (map mã QC1 theo phiếu Day 11),chinh,cùng track 3 c09: mũi tên xanh gán shape=circle
+S055,DaiTuongTL_c09_ann.xml,c09,f19,3,traffic_light,color=green;shape=circle,0,,,ok,Vòng 1: chinh [QC1 thuộc tính sai (map mã QC1 theo phiếu Day 11)] cùng track 3 c09: mũi tên xanh gán shape=circle | Rework: shape=arrow cả track; kiểm lại ok
 S056,DaiTuongTL_c09_ann.xml,c09,f20,16,lane,line_type=solid;color=white,0,,,ok,
 S057,DaiTuongTL_c10_ann.xml,c10,f02,2,lane,line_type=dashed;color=white,0,,,ok,
 S058,DaiTuongTL_c10_ann.xml,c10,f11,4,lane,line_type=solid;color=white,0,,,ok,

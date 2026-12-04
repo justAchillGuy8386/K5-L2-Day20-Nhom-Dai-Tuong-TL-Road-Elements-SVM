@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 08:37:35.178355+00:00</created>
-      <updated>2026-12-04 10:28:05.453250+00:00</updated>
+      <updated>2026-12-04 12:53:49.564872+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -174,7 +174,7 @@ phu</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 11:20:31.021307+00:00</dumped>
+    <dumped>2026-12-04 13:02:02.614051+00:00</dumped>
   </meta>
   <track id="0" label="traffic_light" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="471.33" ytl="346.93" xbr="529.54" ybr="361.19" z_order="0">
@@ -425,83 +425,83 @@ phu</values>
   <track id="3" label="traffic_light" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="954.89" ytl="340.99" xbr="1016.67" ybr="352.87" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="1" keyframe="0" outside="0" occluded="0" xtl="967.72" ytl="336.71" xbr="1032.59" ybr="349.07" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="2" keyframe="0" outside="0" occluded="0" xtl="980.55" ytl="332.44" xbr="1048.51" ybr="345.27" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="3" keyframe="0" outside="0" occluded="0" xtl="993.39" ytl="328.16" xbr="1064.44" ybr="341.47" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="4" keyframe="0" outside="0" occluded="0" xtl="1006.22" ytl="323.88" xbr="1080.36" ybr="337.66" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="5" keyframe="1" outside="0" occluded="0" xtl="1019.05" ytl="319.60" xbr="1096.28" ybr="333.86" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="6" keyframe="0" outside="0" occluded="0" xtl="1035.21" ytl="315.09" xbr="1116.95" ybr="330.06" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="7" keyframe="0" outside="0" occluded="0" xtl="1051.37" ytl="310.57" xbr="1137.62" ybr="326.26" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="8" keyframe="0" outside="0" occluded="0" xtl="1067.52" ytl="306.06" xbr="1158.30" ybr="322.46" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="9" keyframe="0" outside="0" occluded="0" xtl="1083.68" ytl="301.54" xbr="1178.97" ybr="318.65" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="10" keyframe="1" outside="0" occluded="0" xtl="1099.84" ytl="297.03" xbr="1199.64" ybr="314.85" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="11" keyframe="0" outside="0" occluded="0" xtl="1112.38" ytl="293.47" xbr="1208.22" ybr="311.42" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="12" keyframe="0" outside="0" occluded="0" xtl="1124.92" ytl="289.90" xbr="1216.81" ybr="307.99" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="13" keyframe="0" outside="0" occluded="0" xtl="1137.47" ytl="286.34" xbr="1225.39" ybr="304.55" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="14" keyframe="0" outside="0" occluded="0" xtl="1150.01" ytl="282.77" xbr="1233.97" ybr="301.12" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="15" keyframe="0" outside="0" occluded="0" xtl="1162.55" ytl="279.21" xbr="1242.55" ybr="297.69" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="16" keyframe="0" outside="0" occluded="0" xtl="1175.09" ytl="275.64" xbr="1251.13" ybr="294.26" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="17" keyframe="0" outside="0" occluded="0" xtl="1187.63" ytl="272.08" xbr="1259.71" ybr="290.82" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="18" keyframe="0" outside="0" occluded="0" xtl="1200.17" ytl="268.51" xbr="1268.29" ybr="287.39" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
     <box frame="19" keyframe="1" outside="0" occluded="0" xtl="1212.71" ytl="264.95" xbr="1276.87" ybr="283.96" z_order="0">
       <attribute name="color">green</attribute>
-      <attribute name="shape">circle</attribute>
+      <attribute name="shape">arrow</attribute>
     </box>
   </track>
   <track id="4" label="traffic_light" source="manual">

@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 08:36:53.165268+00:00</created>
-      <updated>2026-12-04 10:06:13.964734+00:00</updated>
+      <updated>2026-12-04 12:55:06.095841+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -174,7 +174,7 @@ phu</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 11:20:09.160877+00:00</dumped>
+    <dumped>2026-12-04 13:01:56.764271+00:00</dumped>
   </meta>
   <track id="0" label="traffic_light" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="602.02" ytl="267.33" xbr="621.03" ybr="321.98" z_order="0">
@@ -301,29 +301,29 @@ phu</values>
     </box>
   </track>
   <track id="2" label="crosswalk" source="manual">
-    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="588.95,597.62;878.85,597.62;929.94,639.21;559.25,639.21" z_order="0">
+    <polygon frame="0" keyframe="1" outside="0" occluded="1" points="381.03,597.62;878.85,597.62;929.94,638.02;299.05,638.02" z_order="0">
     </polygon>
-    <polygon frame="1" keyframe="0" outside="0" occluded="0" points="564.95,598.10;875.05,598.10;921.86,649.19;531.21,649.19" z_order="0">
+    <polygon frame="1" keyframe="0" outside="0" occluded="1" points="380.32,598.10;878.02,606.89;921.86,648.00;278.85,648.00" z_order="0">
     </polygon>
-    <polygon frame="2" keyframe="0" outside="0" occluded="0" points="540.95,598.57;871.25,598.57;913.78,659.17;503.17,659.17" z_order="0">
+    <polygon frame="2" keyframe="0" outside="0" occluded="1" points="379.60,598.57;871.25,598.57;883.13,633.74;913.78,657.98;258.65,657.98" z_order="0">
     </polygon>
-    <polygon frame="3" keyframe="0" outside="0" occluded="0" points="516.95,599.05;867.45,599.05;905.70,669.15;475.13,669.15" z_order="0">
+    <polygon frame="3" keyframe="0" outside="0" occluded="1" points="378.89,599.05;867.45,599.05;885.27,651.80;905.70,667.96;238.46,667.96" z_order="0">
     </polygon>
-    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="492.95,599.52;863.64,599.52;897.62,679.13;447.09,679.13" z_order="0">
+    <polygon frame="4" keyframe="0" outside="0" occluded="1" points="378.18,599.52;863.64,599.52;887.41,669.86;897.62,677.94;218.26,677.94" z_order="0">
     </polygon>
-    <polygon frame="5" keyframe="1" outside="0" occluded="0" points="468.95,600.00;859.84,600.00;889.54,689.11;419.05,689.11" z_order="0">
+    <polygon frame="5" keyframe="1" outside="0" occluded="1" points="377.46,600.00;859.84,600.00;889.54,687.92;198.06,687.92" z_order="0">
     </polygon>
-    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="441.15,612.83;883.84,612.83;909.50,689.47;395.05,694.81" z_order="0">
+    <polygon frame="6" keyframe="0" outside="0" occluded="1" points="351.80,612.59;883.84,612.59;906.12,678.53;911.41,693.86;186.65,693.86" z_order="0">
     </polygon>
-    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="413.35,625.66;907.84,625.66;925.66,679.13;933.27,700.51;371.05,700.51" z_order="0">
+    <polygon frame="7" keyframe="0" outside="0" occluded="1" points="326.14,625.19;907.84,625.19;922.69,669.15;933.27,699.80;175.25,699.80" z_order="0">
     </polygon>
-    <polygon frame="8" keyframe="0" outside="0" occluded="0" points="385.54,638.49;931.84,638.49;943.72,674.14;955.13,706.22;347.05,706.22" z_order="0">
+    <polygon frame="8" keyframe="0" outside="0" occluded="1" points="300.48,637.78;931.84,637.78;939.27,659.76;943.72,672.95;955.13,705.74;163.84,705.74" z_order="0">
     </polygon>
-    <polygon frame="9" keyframe="0" outside="0" occluded="0" points="357.74,651.33;955.84,651.33;961.78,669.15;976.99,711.92;323.05,711.92" z_order="0">
+    <polygon frame="9" keyframe="1" outside="0" occluded="0" points="274.81,650.38;955.84,650.38;961.78,667.96;976.99,711.68;152.44,711.68" z_order="0">
     </polygon>
-    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="329.94,664.16;979.84,664.16;998.85,717.62;299.05,717.62" z_order="0">
+    <polygon frame="10" keyframe="1" outside="0" occluded="0" points="249.15,662.97;979.84,662.97;998.85,717.62;141.03,717.62" z_order="0">
     </polygon>
-    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="329.94,664.16;979.84,664.16;998.85,717.62;299.05,717.62" z_order="0">
+    <polygon frame="11" keyframe="0" outside="0" occluded="0" points="289.54,663.56;979.84,663.56;989.35,690.89;998.85,717.62;220.04,717.62" z_order="0">
     </polygon>
     <polygon frame="12" keyframe="1" outside="1" occluded="0" points="329.94,664.16;979.84,664.16;998.85,717.62;299.05,717.62" z_order="0">
     </polygon>

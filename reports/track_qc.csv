@@ -4,9 +4,6 @@ DaiTuongTL_c02_ann.xml,2,crosswalk,f13,QCV-23,dịch 21.7px so với frame trư�
 DaiTuongTL_c02_ann.xml,2,crosswalk,f14,QCV-23,dịch 25.6px so với frame trước (xem lại)
 DaiTuongTL_c02_ann.xml,2,crosswalk,f15,QCV-23,dịch 25.5px so với frame trước (xem lại)
 DaiTuongTL_c02_ann.xml,2,crosswalk,f16,QCV-23,dịch 25.4px so với frame trước (xem lại)
-DaiTuongTL_c04_ann.xml,2,crosswalk,f08,QCV-23,dịch 11.7px so với frame trước (xem lại)
-DaiTuongTL_c04_ann.xml,2,crosswalk,f09,QCV-23,dịch 10.4px so với frame trước (xem lại)
-DaiTuongTL_c04_ann.xml,2,crosswalk,f10,QCV-23,dịch 10.2px so với frame trước (xem lại)
 DaiTuongTL_c04_ann.xml,3,crosswalk,f17,QCV-23,dịch 10.7px so với frame trước (xem lại)
 DaiTuongTL_c04_ann.xml,5,road_curb,f14,QCV-23,dịch 11.4px so với frame trước (xem lại)
 DaiTuongTL_c04_ann.xml,5,road_curb,f15,QCV-23,dịch 13.0px so với frame trước (xem lại)
@@ -15,7 +12,6 @@ DaiTuongTL_c04_ann.xml,5,road_curb,f17,QCV-23,dịch 15.2px so với frame trư�
 DaiTuongTL_c04_ann.xml,5,road_curb,f18,QCV-23,dịch 13.8px so với frame trước (xem lại)
 DaiTuongTL_c04_ann.xml,5,road_curb,f19,QCV-23,dịch 11.1px so với frame trước (xem lại)
 DaiTuongTL_c06_ann.xml,0,traffic_light,f13,QCV-24,track chỉ có 1 frame
-DaiTuongTL_c06_ann.xml,3,traffic_light,f01,QCV-22,color: 2 lần đổi qua lại (ORRRRRRRROORRRRRRRRR)
 DaiTuongTL_c07_ann.xml,0,traffic_light,f01,QCV-24,track chỉ có 1 frame
 DaiTuongTL_c07_ann.xml,1,traffic_light,f01,QCV-24,track chỉ có 1 frame
 DaiTuongTL_c07_ann.xml,2,crosswalk,f01,QCV-24,track chỉ có 1 frame
