@@ -12,7 +12,6 @@ prelabel_vis/
 *.jpg
 *.jpeg
 *.png
-!docs/img/*_blurred.jpg
 
 # Model weights / cache
 *.pt
@@ -31,3 +30,6 @@ Thumbs.db
 # Tài liệu nội bộ của coach, không công khai
 Lab_Day_20.html
 .models/
+
+# Profile trình duyệt dùng cho CVAT (có cookie), không đưa lên git
+.cvat_browser/
